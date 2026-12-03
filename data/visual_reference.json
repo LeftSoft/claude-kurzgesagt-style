@@ -1,0 +1,894 @@
+{
+ "videos": [
+  "raw/or7HNFrK3Lg.mp4",
+  "raw/ujkD4SxPKOI.mp4",
+  "raw/Cyl3X88KEgg.mp4",
+  "raw/yDAAlojz8NU.mp4"
+ ],
+ "metrics": {
+  "cuts_per_min": {
+   "median": 5.75,
+   "min": 1.0,
+   "max": 6.5,
+   "per_video": [
+    6.5,
+    6.0,
+    5.5,
+    1.0
+   ],
+   "segment_min": 1.0,
+   "segment_max": 8.0
+  },
+  "avg_shot_len_s": {
+   "median": 9.1607,
+   "min": 8.3333,
+   "max": 30.0,
+   "per_video": [
+    8.3333,
+    8.5714,
+    9.75,
+    30.0
+   ],
+   "segment_min": 6.6667,
+   "segment_max": 30.0
+  },
+  "median_shot_len_s": {
+   "median": 7.3354,
+   "min": 6.4,
+   "max": 30.0,
+   "per_video": [
+    7.5083,
+    6.4,
+    7.1625,
+    30.0
+   ],
+   "segment_min": 2.9917,
+   "segment_max": 30.0
+  },
+  "hold_frame_share": {
+   "median": 0.3417,
+   "min": 0.2027,
+   "max": 0.4763,
+   "per_video": [
+    0.2027,
+    0.3623,
+    0.321,
+    0.4763
+   ],
+   "segment_min": 0.1239,
+   "segment_max": 0.6007
+  },
+  "still_share_0p25s": {
+   "median": 0.2832,
+   "min": 0.1005,
+   "max": 0.437,
+   "per_video": [
+    0.1005,
+    0.3055,
+    0.2608,
+    0.437
+   ],
+   "segment_min": 0.0173,
+   "segment_max": 0.528
+  },
+  "mean_frame_diff": {
+   "median": 1.1604,
+   "min": 0.8299,
+   "max": 1.5143,
+   "per_video": [
+    1.2777,
+    0.8299,
+    1.5143,
+    1.0431
+   ],
+   "segment_min": 0.5316,
+   "segment_max": 1.793
+  },
+  "camera_static_share": {
+   "median": 0.4096,
+   "min": 0.262,
+   "max": 0.5649,
+   "per_video": [
+    0.3867,
+    0.4325,
+    0.5649,
+    0.262
+   ],
+   "segment_min": 0.2473,
+   "segment_max": 0.6677
+  },
+  "camera_pan_share": {
+   "median": 0.1403,
+   "min": 0.1011,
+   "max": 0.3383,
+   "per_video": [
+    0.3383,
+    0.166,
+    0.1145,
+    0.1011
+   ],
+   "segment_min": 0.0272,
+   "segment_max": 0.4132
+  },
+  "camera_zoom_share": {
+   "median": 0.361,
+   "min": 0.2749,
+   "max": 0.6369,
+   "per_video": [
+    0.2749,
+    0.4015,
+    0.3206,
+    0.6369
+   ],
+   "segment_min": 0.2001,
+   "segment_max": 0.7255
+  },
+  "zoom_in_share_of_zoom": {
+   "median": 0.5561,
+   "min": 0.4439,
+   "max": 0.6654,
+   "per_video": [
+    0.5611,
+    0.551,
+    0.4439,
+    0.6654
+   ],
+   "segment_min": 0.3524,
+   "segment_max": 0.9295
+  },
+  "zoom_speed_median_pct_s": {
+   "median": 5.9666,
+   "min": 5.4147,
+   "max": 8.9401,
+   "per_video": [
+    5.4147,
+    6.3037,
+    5.6296,
+    8.9401
+   ],
+   "segment_min": 3.3668,
+   "segment_max": 10.4486
+  },
+  "zoom_speed_p90_pct_s": {
+   "median": 36.9712,
+   "min": 12.6463,
+   "max": 56.1635,
+   "per_video": [
+    12.6463,
+    18.0256,
+    56.1635,
+    55.9169
+   ],
+   "segment_min": 7.9888,
+   "segment_max": 97.3059
+  },
+  "pan_speed_median_w_s": {
+   "median": 0.0609,
+   "min": 0.0438,
+   "max": 0.1857,
+   "per_video": [
+    0.0438,
+    0.0662,
+    0.0555,
+    0.1857
+   ],
+   "segment_min": 0.0235,
+   "segment_max": 0.3342
+  },
+  "zoom_ease_peak_over_mean": {
+   "median": 2.012,
+   "min": 1.369,
+   "max": 2.3904,
+   "per_video": [
+    2.2127,
+    1.369,
+    2.3904,
+    1.8113
+   ],
+   "segment_min": 1.2394,
+   "segment_max": 3.0866
+  },
+  "trans_continuous_move_share": {
+   "median": 0.3304,
+   "min": 0.0,
+   "max": 0.45,
+   "per_video": [
+    0.45,
+    0.25,
+    0.4107,
+    0.0
+   ],
+   "segment_min": 0.0,
+   "segment_max": 0.5714
+  },
+  "trans_colour_match_share": {
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.1,
+   "per_video": [
+    0.1,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "segment_min": 0.0,
+   "segment_max": 0.2
+  },
+  "trans_hard_share": {
+   "median": 0.6697,
+   "min": 0.45,
+   "max": 1.0,
+   "per_video": [
+    0.45,
+    0.75,
+    0.5893,
+    1.0
+   ],
+   "segment_min": 0.4,
+   "segment_max": 1.0
+  },
+  "soft_scene_changes_per_min": {
+   "median": 6.0,
+   "min": 4.5,
+   "max": 14.0,
+   "per_video": [
+    4.5,
+    6.0,
+    6.0,
+    14.0
+   ],
+   "segment_min": 1.0,
+   "segment_max": 15.0
+  },
+  "tracking_valid_share": {
+   "median": 0.9315,
+   "min": 0.8358,
+   "max": 0.9395,
+   "per_video": [
+    0.9388,
+    0.9241,
+    0.9395,
+    0.8358
+   ],
+   "segment_min": 0.8183,
+   "segment_max": 0.9931
+  },
+  "dips_to_black_per_min": {
+   "median": 0.25,
+   "min": 0.0,
+   "max": 3.5,
+   "per_video": [
+    0.5,
+    0.0,
+    0.0,
+    3.5
+   ],
+   "segment_min": 0.0,
+   "segment_max": 4.0
+  },
+  "hue_red_share": {
+   "median": 0.0611,
+   "min": 0.0137,
+   "max": 0.1094,
+   "per_video": [
+    0.1094,
+    0.0803,
+    0.042,
+    0.0137
+   ],
+   "segment_min": 0.0032,
+   "segment_max": 0.2156
+  },
+  "hue_orange_share": {
+   "median": 0.043,
+   "min": 0.0098,
+   "max": 0.203,
+   "per_video": [
+    0.203,
+    0.0438,
+    0.0422,
+    0.0098
+   ],
+   "segment_min": 0.0,
+   "segment_max": 0.3843
+  },
+  "hue_yellow_share": {
+   "median": 0.011,
+   "min": 0.0063,
+   "max": 0.028,
+   "per_video": [
+    0.028,
+    0.0105,
+    0.0114,
+    0.0063
+   ],
+   "segment_min": 0.0,
+   "segment_max": 0.0428
+  },
+  "hue_green_share": {
+   "median": 0.0144,
+   "min": 0.0001,
+   "max": 0.0554,
+   "per_video": [
+    0.0221,
+    0.0554,
+    0.0066,
+    0.0001
+   ],
+   "segment_min": 0.0,
+   "segment_max": 0.0581
+  },
+  "hue_teal_share": {
+   "median": 0.1573,
+   "min": 0.0689,
+   "max": 0.7733,
+   "per_video": [
+    0.1479,
+    0.1667,
+    0.0689,
+    0.7733
+   ],
+   "segment_min": 0.0241,
+   "segment_max": 0.783
+  },
+  "hue_blue_share": {
+   "median": 0.2661,
+   "min": 0.0857,
+   "max": 0.5814,
+   "per_video": [
+    0.2797,
+    0.2525,
+    0.5814,
+    0.0857
+   ],
+   "segment_min": 0.0255,
+   "segment_max": 0.6349
+  },
+  "hue_purple_share": {
+   "median": 0.1615,
+   "min": 0.0273,
+   "max": 0.2528,
+   "per_video": [
+    0.1045,
+    0.2528,
+    0.2184,
+    0.0273
+   ],
+   "segment_min": 0.0091,
+   "segment_max": 0.3343
+  },
+  "hue_magenta_share": {
+   "median": 0.0947,
+   "min": 0.0292,
+   "max": 0.1379,
+   "per_video": [
+    0.1056,
+    0.1379,
+    0.0292,
+    0.0838
+   ],
+   "segment_min": 0.0105,
+   "segment_max": 0.2007
+  },
+  "chromatic_pixel_share": {
+   "median": 0.506,
+   "min": 0.0337,
+   "max": 0.7953,
+   "per_video": [
+    0.7953,
+    0.4841,
+    0.5279,
+    0.0337
+   ],
+   "segment_min": 0.0087,
+   "segment_max": 0.9234
+  },
+  "saturation_mean": {
+   "median": 0.7344,
+   "min": 0.3052,
+   "max": 0.8191,
+   "per_video": [
+    0.7882,
+    0.6805,
+    0.8191,
+    0.3052
+   ],
+   "segment_min": 0.2754,
+   "segment_max": 0.8403
+  },
+  "saturation_frame_p10": {
+   "median": 0.5079,
+   "min": 0.1,
+   "max": 0.6175,
+   "per_video": [
+    0.6175,
+    0.5041,
+    0.5117,
+    0.1
+   ],
+   "segment_min": 0.0074,
+   "segment_max": 0.7728
+  },
+  "saturation_frame_p90": {
+   "median": 0.8712,
+   "min": 0.5151,
+   "max": 0.9355,
+   "per_video": [
+    0.9045,
+    0.838,
+    0.9355,
+    0.5151
+   ],
+   "segment_min": 0.4726,
+   "segment_max": 0.9769
+  },
+  "value_mean": {
+   "median": 0.3326,
+   "min": 0.1103,
+   "max": 0.6316,
+   "per_video": [
+    0.6316,
+    0.2542,
+    0.411,
+    0.1103
+   ],
+   "segment_min": 0.0591,
+   "segment_max": 0.7835
+  },
+  "lightness_mean_L": {
+   "median": 19.079,
+   "min": 9.7926,
+   "max": 42.9584,
+   "per_video": [
+    42.9584,
+    15.0736,
+    23.0845,
+    9.7926
+   ],
+   "segment_min": 5.1968,
+   "segment_max": 52.0464
+  },
+  "dark_pixel_share": {
+   "median": 0.748,
+   "min": 0.3049,
+   "max": 0.8803,
+   "per_video": [
+    0.3049,
+    0.8082,
+    0.6879,
+    0.8803
+   ],
+   "segment_min": 0.1217,
+   "segment_max": 0.9483
+  },
+  "dark_background_frame_share": {
+   "median": 0.8597,
+   "min": 0.4062,
+   "max": 0.9986,
+   "per_video": [
+    0.4062,
+    0.9986,
+    0.7611,
+    0.9583
+   ],
+   "segment_min": 0.1778,
+   "segment_max": 1.0
+  },
+  "contrast_L_std": {
+   "median": 18.2026,
+   "min": 11.9474,
+   "max": 21.2444,
+   "per_video": [
+    20.0616,
+    16.3436,
+    21.2444,
+    11.9474
+   ],
+   "segment_min": 10.4746,
+   "segment_max": 25.6747
+  },
+  "contrast_L_p95_p5": {
+   "median": 53.9423,
+   "min": 29.4311,
+   "max": 63.9939,
+   "per_video": [
+    62.0316,
+    45.8529,
+    63.9939,
+    29.4311
+   ],
+   "segment_min": 22.0581,
+   "segment_max": 79.5471
+  },
+  "distinct_hues_per_frame": {
+   "median": 3.25,
+   "min": 0.5,
+   "max": 5.0,
+   "per_video": [
+    3.5,
+    5.0,
+    3.0,
+    0.5
+   ],
+   "segment_min": 0.0,
+   "segment_max": 6.0
+  },
+  "colorfulness": {
+   "median": 66.065,
+   "min": 8.2677,
+   "max": 110.6546,
+   "per_video": [
+    110.6546,
+    59.0735,
+    73.0565,
+    8.2677
+   ],
+   "segment_min": 7.7496,
+   "segment_max": 123.7937
+  },
+  "colors_for_90pct_pixels": {
+   "median": 33.0,
+   "min": 5.5,
+   "max": 62.0,
+   "per_video": [
+    62.0,
+    29.0,
+    37.0,
+    5.5
+   ],
+   "segment_min": 4.0,
+   "segment_max": 76.0
+  },
+  "edge_density": {
+   "median": 0.0379,
+   "min": 0.02,
+   "max": 0.0454,
+   "per_video": [
+    0.0412,
+    0.0347,
+    0.0454,
+    0.02
+   ],
+   "segment_min": 0.0126,
+   "segment_max": 0.0621
+  },
+  "outline_dark_share_of_edges": {
+   "median": 0.0328,
+   "min": 0.0201,
+   "max": 0.0401,
+   "per_video": [
+    0.0401,
+    0.0324,
+    0.0332,
+    0.0201
+   ],
+   "segment_min": 0.0052,
+   "segment_max": 0.0596
+  },
+  "outline_light_share_of_edges": {
+   "median": 0.0781,
+   "min": 0.0641,
+   "max": 0.1376,
+   "per_video": [
+    0.0641,
+    0.0863,
+    0.07,
+    0.1376
+   ],
+   "segment_min": 0.0287,
+   "segment_max": 0.1539
+  },
+  "soft_ramp_pixel_share": {
+   "median": 0.1693,
+   "min": 0.1107,
+   "max": 0.211,
+   "per_video": [
+    0.2034,
+    0.1351,
+    0.1107,
+    0.211
+   ],
+   "segment_min": 0.064,
+   "segment_max": 0.2233
+  },
+  "sharp_edge_pixel_share": {
+   "median": 0.0278,
+   "min": 0.0213,
+   "max": 0.0379,
+   "per_video": [
+    0.0268,
+    0.0288,
+    0.0379,
+    0.0213
+   ],
+   "segment_min": 0.0093,
+   "segment_max": 0.0528
+  },
+  "region_flat_share": {
+   "median": 0.1729,
+   "min": 0.0823,
+   "max": 0.2549,
+   "per_video": [
+    0.0823,
+    0.1123,
+    0.2334,
+    0.2549
+   ],
+   "segment_min": 0.0334,
+   "segment_max": 0.4764
+  },
+  "region_gradient_share": {
+   "median": 0.8242,
+   "min": 0.7448,
+   "max": 0.9153,
+   "per_video": [
+    0.9153,
+    0.8863,
+    0.7621,
+    0.7448
+   ],
+   "segment_min": 0.5231,
+   "segment_max": 0.9664
+  },
+  "region_textured_share": {
+   "median": 0.0019,
+   "min": 0.0003,
+   "max": 0.0046,
+   "per_video": [
+    0.0025,
+    0.0014,
+    0.0046,
+    0.0003
+   ],
+   "segment_min": 0.0,
+   "segment_max": 0.0077
+  },
+  "flat_looking_regions_that_are_gradients": {
+   "median": 0.8268,
+   "min": 0.7451,
+   "max": 0.9174,
+   "per_video": [
+    0.9174,
+    0.8877,
+    0.7658,
+    0.7451
+   ],
+   "segment_min": 0.5235,
+   "segment_max": 0.9666
+  },
+  "gradient_share_of_untextured_shapes_by_count": {
+   "median": 0.6761,
+   "min": 0.4627,
+   "max": 0.7131,
+   "per_video": [
+    0.6612,
+    0.7131,
+    0.4627,
+    0.6909
+   ],
+   "segment_min": 0.3377,
+   "segment_max": 0.8809
+  },
+  "gradient_amplitude_deltaE_median": {
+   "median": 14.6761,
+   "min": 10.936,
+   "max": 22.2925,
+   "per_video": [
+    17.8439,
+    22.2925,
+    10.936,
+    11.5084
+   ],
+   "segment_min": 9.5802,
+   "segment_max": 27.7701
+  },
+  "gradient_linear_share": {
+   "median": 0.3394,
+   "min": 0.2282,
+   "max": 0.4081,
+   "per_video": [
+    0.3723,
+    0.4081,
+    0.2282,
+    0.3065
+   ],
+   "segment_min": 0.1657,
+   "segment_max": 0.4396
+  },
+  "noise_sigma_L": {
+   "median": 0.039,
+   "min": 0.0245,
+   "max": 0.0718,
+   "per_video": [
+    0.0718,
+    0.0341,
+    0.0245,
+    0.0439
+   ],
+   "segment_min": 0.0157,
+   "segment_max": 0.0722
+  },
+  "glow_frame_share": {
+   "median": 0.5379,
+   "min": 0.4909,
+   "max": 0.7076,
+   "per_video": [
+    0.5417,
+    0.4909,
+    0.5341,
+    0.7076
+   ],
+   "segment_min": 0.2597,
+   "segment_max": 0.8194
+  },
+  "glow_objects_per_frame": {
+   "median": 1.5896,
+   "min": 1.0798,
+   "max": 4.8895,
+   "per_video": [
+    1.6187,
+    1.5604,
+    1.0798,
+    4.8895
+   ],
+   "segment_min": 0.6111,
+   "segment_max": 5.9569
+  },
+  "glow_share_of_bright_objects": {
+   "median": 0.168,
+   "min": 0.0876,
+   "max": 0.4614,
+   "per_video": [
+    0.1283,
+    0.2077,
+    0.0876,
+    0.4614
+   ],
+   "segment_min": 0.0587,
+   "segment_max": 0.5496
+  },
+  "glow_halfradius_w": {
+   "median": 0.0174,
+   "min": 0.013,
+   "max": 0.0192,
+   "per_video": [
+    0.0192,
+    0.0156,
+    0.0192,
+    0.013
+   ],
+   "segment_min": 0.0104,
+   "segment_max": 0.0229
+  },
+  "shape_count_per_frame": {
+   "median": 34.625,
+   "min": 2.5,
+   "max": 38.0,
+   "per_video": [
+    38.0,
+    33.75,
+    35.5,
+    2.5
+   ],
+   "segment_min": 2.0,
+   "segment_max": 51.5
+  },
+  "object_count_per_frame": {
+   "median": 6.5,
+   "min": 4.5,
+   "max": 8.5,
+   "per_video": [
+    4.5,
+    8.5,
+    5.0,
+    8.0
+   ],
+   "segment_min": 3.0,
+   "segment_max": 12.0
+  },
+  "negative_space_share": {
+   "median": 0.577,
+   "min": 0.4844,
+   "max": 0.6488,
+   "per_video": [
+    0.5392,
+    0.6148,
+    0.4844,
+    0.6488
+   ],
+   "segment_min": 0.329,
+   "segment_max": 0.7477
+  },
+  "background_region_share": {
+   "median": 0.6304,
+   "min": 0.5664,
+   "max": 0.9167,
+   "per_video": [
+    0.6197,
+    0.6411,
+    0.5664,
+    0.9167
+   ],
+   "segment_min": 0.4381,
+   "segment_max": 0.9488
+  },
+  "subject_x_median": {
+   "median": 0.5033,
+   "min": 0.4964,
+   "max": 0.5257,
+   "per_video": [
+    0.5257,
+    0.5052,
+    0.4964,
+    0.5015
+   ],
+   "segment_min": 0.4915,
+   "segment_max": 0.5558
+  },
+  "subject_y_median": {
+   "median": 0.5076,
+   "min": 0.5,
+   "max": 0.5256,
+   "per_video": [
+    0.5256,
+    0.5,
+    0.5082,
+    0.5071
+   ],
+   "segment_min": 0.4651,
+   "segment_max": 0.586
+  },
+  "subject_center_third_share": {
+   "median": 0.9396,
+   "min": 0.8097,
+   "max": 0.9986,
+   "per_video": [
+    0.8097,
+    0.9986,
+    0.9785,
+    0.9007
+   ],
+   "segment_min": 0.6292,
+   "segment_max": 1.0
+  },
+  "detail_top20_block_share": {
+   "median": 0.7432,
+   "min": 0.7023,
+   "max": 0.7722,
+   "per_video": [
+    0.7433,
+    0.7722,
+    0.7023,
+    0.7431
+   ],
+   "segment_min": 0.5511,
+   "segment_max": 0.9356
+  },
+  "text_frame_share": {
+   "median": 0.2917,
+   "min": 0.0889,
+   "max": 0.325,
+   "per_video": [
+    0.2889,
+    0.2945,
+    0.325,
+    0.0889
+   ],
+   "segment_min": 0.0486,
+   "segment_max": 0.4625
+  },
+  "palette_colors_ge5pct": {
+   "median": 5.25,
+   "min": 4.0,
+   "max": 6.5,
+   "per_video": [
+    6.5,
+    4.5,
+    6.0,
+    4.0
+   ],
+   "segment_min": 4.0,
+   "segment_max": 7.0
+  }
+ }
+}

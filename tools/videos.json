@@ -1,0 +1,14 @@
+{
+  "_note": "Manual annotations (our own, from listening + captions + loudness timeline). Times in seconds of the downloaded mp4. hook_start = first narrated word of the story (after any pre-roll ad); hook_end = the title/chapter-card moment that closes the intro; content_end = start of the shop/support promo at the end.",
+  "or7HNFrK3Lg": {"short": "Neptune", "title": "Something Is Very Wrong Inside Neptune",
+                  "preroll_ad": [0.0, 12.4], "hook_start": 13.1, "hook_end": 53.5, "content_end": 756.6,
+                  "exclude": [[287.0, 371.0]], "_exclude_note": "Ground News sponsor read 4:47-6:11 (pre-roll pin ad 0-12.4 is before hook_start)"},
+  "ujkD4SxPKOI": {"short": "AI crossed the line", "title": "AI Just Crossed the Terrifying Line - Now What?",
+                  "preroll_ad": null, "hook_start": 0.0, "hook_end": 52.8, "content_end": 1248.1,
+                  "caption_not_spoken": [49.2, 49.364], "_caption_note": "on-screen speech bubble text, not narrated"},
+  "Cyl3X88KEgg": {"short": "Never leave the solar system", "title": "Why Humanity Will Never Leave The Solar System",
+                  "preroll_ad": null, "hook_start": 0.0, "hook_end": 48.8, "content_end": null,
+                  "exclude": [[242.0, 313.0]], "_exclude_note": "Saily sponsor read 4:02-5:13"},
+  "yDAAlojz8NU": {"short": "Scariest place", "title": "This Is the Scariest Place in The Universe",
+                  "preroll_ad": null, "hook_start": 1.0, "hook_end": 72.3, "content_end": 509.4}
+}

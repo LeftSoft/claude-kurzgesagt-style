@@ -1,0 +1,895 @@
+{
+ "yDAAlojz8NU": {
+  "id": "yDAAlojz8NU",
+  "short": "Scariest place",
+  "title": "This Is the Scariest Place in The Universe",
+  "hook": {
+   "start": 1.0,
+   "end": 72.3,
+   "excluded": [],
+   "duration_s": 71.3,
+   "n_words_caption": 144,
+   "n_words_asr": 144,
+   "words_per_s": 2.02,
+   "words_per_min": 121.2,
+   "n_sentences": 10,
+   "mean_sentence_words": 14.4,
+   "median_sentence_words": 14,
+   "pauses_over_0.6s": 8,
+   "pauses_per_min": 6.7,
+   "mean_pause_s": 0.91,
+   "numbers_spoken": 3,
+   "numbers_soft_one_first_half": 0,
+   "seconds_per_number": 23.8,
+   "you_count": 0,
+   "you_per_min": 0.0,
+   "you_per_100_words": 0.0,
+   "questions": 0,
+   "but_count": 2,
+   "negation_words": 2,
+   "lets_invitations": 1
+  },
+  "full_measured": {
+   "start": 1.0,
+   "end": 509.4,
+   "excluded": [],
+   "duration_s": 508.4,
+   "n_words_caption": 1216,
+   "n_words_asr": 1213,
+   "words_per_s": 2.39,
+   "words_per_min": 143.2,
+   "n_sentences": 77,
+   "mean_sentence_words": 15.8,
+   "median_sentence_words": 15,
+   "pauses_over_0.6s": 63,
+   "pauses_per_min": 7.4,
+   "mean_pause_s": 1.07,
+   "numbers_spoken": 22,
+   "numbers_soft_one_first_half": 3,
+   "seconds_per_number": 23.1,
+   "you_count": 12,
+   "you_per_min": 1.42,
+   "you_per_100_words": 0.99,
+   "questions": 5,
+   "but_count": 8,
+   "negation_words": 20,
+   "lets_invitations": 2
+  },
+  "hook_share_of_content": 0.14,
+  "first_sentences": [
+   {
+    "t": 1.68,
+    "text": "The vast majority of the cosmos is voids.",
+    "words": 8,
+    "tense_heuristic": "present",
+    "addresses_you": false
+   },
+   {
+    "t": 5.68,
+    "text": "Gigantic, unfathomably large spaces of empty nothingness.",
+    "words": 7,
+    "tense_heuristic": "present",
+    "addresses_you": false
+   },
+   {
+    "t": 10.48,
+    "text": "Bubbles of eternal night, stretching hundreds of millions of light-years, almost entirely devoid of galaxies, stars, or light.",
+    "words": 19,
+    "tense_heuristic": "present",
+    "addresses_you": false
+   }
+  ],
+  "hook_structures": {
+   "negation_sentences": [
+    "Voids are not just the absence of stuff but weird worlds of darkness that are growing, drifting, colliding and merging with each other – Inside them space itself is stretched violently and it's almost impossible to enter them.",
+    "No matter how large a cluster or supercluster of galaxies gets, there always seems to be an even larger void nearby."
+   ],
+   "but_sentences": [
+    "Voids are not just the absence of stuff but weird worlds of darkness that are growing, drifting, colliding and merging with each other – Inside them space itself is stretched violently and it's almost impossible to enter them.",
+    "But they sculpt the entire universe and may ultimately decide its fate."
+   ],
+   "invitations": [
+    "Let’s jump off the cosmic cliff and drop into the heart of cosmic nothingness."
+   ],
+   "questions": []
+  },
+  "title_cards_in_captions": [
+   {
+    "t": 72.32,
+    "text": "The Loneliest Place in the Universe"
+   },
+   {
+    "t": 248.8,
+    "text": "A Universe of Bubbles"
+   }
+  ],
+  "calls_to_action_whole_video_captions": {
+   "subscribe": 0,
+   "like_the_video": 0,
+   "patreon_patron": 0,
+   "shop_or_store": 3,
+   "share": 0,
+   "watch_to_end": 0
+  },
+  "central_phrases_full": {
+   "2": [
+    [
+     "light years",
+     7
+    ],
+    [
+     "million light",
+     5
+    ],
+    [
+     "dark matter",
+     4
+    ],
+    [
+     "void galaxies",
+     4
+    ],
+    [
+     "galaxy clusters",
+     3
+    ],
+    [
+     "dark energy",
+     3
+    ]
+   ],
+   "3": [
+    [
+     "million light years",
+     5
+    ],
+    [
+     "millions of light",
+     2
+    ],
+    [
+     "speed of light",
+     2
+    ],
+    [
+     "light years away",
+     2
+    ],
+    [
+     "light years across",
+     2
+    ],
+    [
+     "thousands of galaxies",
+     2
+    ]
+   ],
+   "4": [
+    [
+     "millions of light years",
+     2
+    ],
+    [
+     "million light years across",
+     2
+    ]
+   ],
+   "1": [
+    [
+     "galaxies",
+     20
+    ],
+    [
+     "void",
+     16
+    ],
+    [
+     "voids",
+     13
+    ],
+    [
+     "light",
+     12
+    ],
+    [
+     "cosmic",
+     12
+    ],
+    [
+     "universe",
+     11
+    ],
+    [
+     "inside",
+     9
+    ],
+    [
+     "galaxy",
+     9
+    ],
+    [
+     "years",
+     8
+    ],
+    [
+     "dark",
+     8
+    ]
+   ]
+  },
+  "hook_text": "The vast majority of the cosmos is voids. Gigantic, unfathomably large spaces of empty nothingness. Bubbles of eternal night, stretching hundreds of millions of light-years, almost entirely devoid of galaxies, stars, or light. The loneliest places in existence. Voids are not just the absence of stuff but weird worlds of darkness that are growing, drifting, colliding and merging with each other – Inside them space itself is stretched violently and it's almost impossible to enter them. Simply put: voids are weird and scary. But they sculpt the entire universe and may ultimately decide its fate. Today we know of over 8,000 voids and supervoids, and we keep discovering more. No matter how large a cluster or supercluster of galaxies gets, there always seems to be an even larger void nearby. Let’s jump off the cosmic cliff and drop into the heart of cosmic nothingness."
+ },
+ "Cyl3X88KEgg": {
+  "id": "Cyl3X88KEgg",
+  "short": "Never leave the solar system",
+  "title": "Why Humanity Will Never Leave The Solar System",
+  "hook": {
+   "start": 0.0,
+   "end": 48.8,
+   "excluded": [],
+   "duration_s": 48.8,
+   "n_words_caption": 123,
+   "n_words_asr": 121,
+   "words_per_s": 2.48,
+   "words_per_min": 148.8,
+   "n_sentences": 11,
+   "mean_sentence_words": 11.2,
+   "median_sentence_words": 9,
+   "pauses_over_0.6s": 7,
+   "pauses_per_min": 8.6,
+   "mean_pause_s": 0.75,
+   "numbers_spoken": 1,
+   "numbers_soft_one_first_half": 0,
+   "seconds_per_number": 48.8,
+   "you_count": 1,
+   "you_per_min": 1.23,
+   "you_per_100_words": 0.81,
+   "questions": 3,
+   "but_count": 2,
+   "negation_words": 5,
+   "lets_invitations": 0
+  },
+  "full_measured": {
+   "start": 0.0,
+   "end": 758.9,
+   "excluded": [
+    [
+     242.0,
+     313.0
+    ]
+   ],
+   "duration_s": 687.9,
+   "n_words_caption": 1945,
+   "n_words_asr": 1986,
+   "words_per_s": 2.89,
+   "words_per_min": 173.2,
+   "n_sentences": 123,
+   "mean_sentence_words": 15.8,
+   "median_sentence_words": 15,
+   "pauses_over_0.6s": 86,
+   "pauses_per_min": 7.5,
+   "mean_pause_s": 0.83,
+   "numbers_spoken": 49,
+   "numbers_soft_one_first_half": 11,
+   "seconds_per_number": 14.0,
+   "you_count": 12,
+   "you_per_min": 1.05,
+   "you_per_100_words": 0.62,
+   "questions": 7,
+   "but_count": 19,
+   "negation_words": 31,
+   "lets_invitations": 4
+  },
+  "hook_share_of_content": 0.071,
+  "first_sentences": [
+   {
+    "t": 0.5,
+    "text": "You will never leave the solar system.",
+    "words": 7,
+    "tense_heuristic": "future",
+    "addresses_you": true
+   },
+   {
+    "t": 3.78,
+    "text": "Nobody alive today will.",
+    "words": 4,
+    "tense_heuristic": "future",
+    "addresses_you": false
+   },
+   {
+    "t": 6.06,
+    "text": "And maybe no human ever.",
+    "words": 5,
+    "tense_heuristic": "present",
+    "addresses_you": false
+   }
+  ],
+  "hook_structures": {
+   "negation_sentences": [
+    "You will never leave the solar system.",
+    "Nobody alive today will.",
+    "And maybe no human ever.",
+    "And not just us – there may be millions of alien civilizations in the universe, none of them ever able to venture into deep space in a meaningful way."
+   ],
+   "but_sentences": [
+    "Ok but how can this be?",
+    "But there is a catch: We are pushing up against fundamental physics."
+   ],
+   "invitations": [],
+   "questions": [
+    "Ok but how can this be?",
+    "What is this barrier, made of dust and nothingness?",
+    "And why is it so hard to overcome?"
+   ]
+  },
+  "title_cards_in_captions": [
+   {
+    "t": 48.783,
+    "text": "You Don’t Understand How Large Space Is."
+   },
+   {
+    "t": 51.783,
+    "text": "We Don’t Either."
+   },
+   {
+    "t": 318.663,
+    "text": "Space Hates You: The Barrier of Dust"
+   },
+   {
+    "t": 662.023,
+    "text": "Conclusion"
+   }
+  ],
+  "calls_to_action_whole_video_captions": {
+   "subscribe": 0,
+   "like_the_video": 0,
+   "patreon_patron": 0,
+   "shop_or_store": 0,
+   "share": 0,
+   "watch_to_end": 0
+  },
+  "central_phrases_full": {
+   "2": [
+    [
+     "solar system",
+     6
+    ],
+    [
+     "alpha centauri",
+     4
+    ],
+    [
+     "speed limit",
+     3
+    ],
+    [
+     "human ever",
+     2
+    ],
+    [
+     "invisible barrier",
+     2
+    ],
+    [
+     "deep space",
+     2
+    ]
+   ],
+   "3": [
+    [
+     "speed of light",
+     8
+    ],
+    [
+     "amount of time",
+     2
+    ],
+    [
+     "enough to reach",
+     2
+    ],
+    [
+     "grain of dust",
+     2
+    ],
+    [
+     "light years away",
+     2
+    ],
+    [
+     "way more advanced",
+     2
+    ]
+   ],
+   "4": [
+    [
+     "edge of the solar",
+     2
+    ],
+    [
+     "fraction of the speed",
+     2
+    ]
+   ],
+   "1": [
+    [
+     "years",
+     20
+    ],
+    [
+     "space",
+     15
+    ],
+    [
+     "speed",
+     13
+    ],
+    [
+     "light",
+     11
+    ],
+    [
+     "system",
+     9
+    ],
+    [
+     "solar",
+     7
+    ],
+    [
+     "time",
+     7
+    ],
+    [
+     "dust",
+     7
+    ],
+    [
+     "fast",
+     7
+    ],
+    [
+     "enough",
+     7
+    ]
+   ]
+  },
+  "hook_text": "You will never leave the solar system. Nobody alive today will. And maybe no human ever. Locked in by an invisible barrier, impossible to overcome for carbon based animals like us. And not just us – there may be millions of alien civilizations in the universe, none of them ever able to venture into deep space in a meaningful way. Ok but how can this be? We've made countless videos imagining how the exploration of the galaxy and beyond should just be a question of time. Sort of mandatory for civilizations at a certain point. But there is a catch: We are pushing up against fundamental physics. What is this barrier, made of dust and nothingness? And why is it so hard to overcome?"
+ },
+ "or7HNFrK3Lg": {
+  "id": "or7HNFrK3Lg",
+  "short": "Neptune",
+  "title": "Something Is Very Wrong Inside Neptune",
+  "hook": {
+   "start": 13.1,
+   "end": 53.5,
+   "excluded": [],
+   "duration_s": 40.4,
+   "n_words_caption": 87,
+   "n_words_asr": 84,
+   "words_per_s": 2.08,
+   "words_per_min": 124.8,
+   "n_sentences": 8,
+   "mean_sentence_words": 10.9,
+   "median_sentence_words": 10,
+   "pauses_over_0.6s": 5,
+   "pauses_per_min": 7.4,
+   "mean_pause_s": 0.84,
+   "numbers_spoken": 0,
+   "numbers_soft_one_first_half": 2,
+   "seconds_per_number": 40.4,
+   "you_count": 2,
+   "you_per_min": 2.97,
+   "you_per_100_words": 2.3,
+   "questions": 1,
+   "but_count": 0,
+   "negation_words": 2,
+   "lets_invitations": 1
+  },
+  "full_measured": {
+   "start": 13.1,
+   "end": 756.6,
+   "excluded": [
+    [
+     287.0,
+     371.0
+    ]
+   ],
+   "duration_s": 659.5,
+   "n_words_caption": 1498,
+   "n_words_asr": 1490,
+   "words_per_s": 2.26,
+   "words_per_min": 135.6,
+   "n_sentences": 111,
+   "mean_sentence_words": 13.5,
+   "median_sentence_words": 12,
+   "pauses_over_0.6s": 90,
+   "pauses_per_min": 8.2,
+   "mean_pause_s": 1.27,
+   "numbers_spoken": 22,
+   "numbers_soft_one_first_half": 8,
+   "seconds_per_number": 30.0,
+   "you_count": 21,
+   "you_per_min": 1.91,
+   "you_per_100_words": 1.4,
+   "questions": 2,
+   "but_count": 13,
+   "negation_words": 25,
+   "lets_invitations": 4
+  },
+  "hook_share_of_content": 0.061,
+  "first_sentences": [
+   {
+    "t": 13.28,
+    "text": "You know nothing about Neptune.",
+    "words": 5,
+    "tense_heuristic": "present",
+    "addresses_you": true
+   },
+   {
+    "t": 15.6,
+    "text": "No one does.",
+    "words": 3,
+    "tense_heuristic": "present",
+    "addresses_you": false
+   },
+   {
+    "t": 17.14,
+    "text": "Except that it is one of the scariest and most mysterious planets we know of – and that it may be much weirder than we thought.",
+    "words": 25,
+    "tense_heuristic": "present",
+    "addresses_you": false
+   }
+  ],
+  "hook_structures": {
+   "negation_sentences": [
+    "You know nothing about Neptune.",
+    "No one does."
+   ],
+   "but_sentences": [
+    "Except that it is one of the scariest and most mysterious planets we know of – and that it may be much weirder than we thought."
+   ],
+   "invitations": [
+    "Ready?",
+    "Let’s circle down…"
+   ],
+   "questions": [
+    "Ready?"
+   ]
+  },
+  "title_cards_in_captions": [
+   {
+    "t": 283.36,
+    "text": "The Journey to the Black Ice Core"
+   },
+   {
+    "t": 294.32,
+    "text": "BEYOND Pluto??!!!!"
+   },
+   {
+    "t": 607.28,
+    "text": "The Lava Ocean World"
+   }
+  ],
+  "calls_to_action_whole_video_captions": {
+   "subscribe": 0,
+   "like_the_video": 0,
+   "patreon_patron": 0,
+   "shop_or_store": 4,
+   "share": 0,
+   "watch_to_end": 0
+  },
+  "central_phrases_full": {
+   "2": [
+    [
+     "black ice",
+     4
+    ],
+    [
+     "genuinely new",
+     2
+    ],
+    [
+     "solar system",
+     2
+    ],
+    [
+     "ice giant",
+     2
+    ],
+    [
+     "kilometers below",
+     2
+    ],
+    [
+     "red hydrogen",
+     2
+    ]
+   ],
+   "3": [
+    [
+     "hundreds of kilometers",
+     3
+    ],
+    [
+     "know so little",
+     2
+    ]
+   ],
+   "4": [],
+   "1": [
+    [
+     "neptune",
+     9
+    ],
+    [
+     "hydrogen",
+     9
+    ],
+    [
+     "water",
+     9
+    ],
+    [
+     "ocean",
+     9
+    ],
+    [
+     "know",
+     7
+    ],
+    [
+     "kilometers",
+     7
+    ],
+    [
+     "different",
+     6
+    ],
+    [
+     "below",
+     6
+    ],
+    [
+     "earth",
+     6
+    ],
+    [
+     "pressure",
+     6
+    ]
+   ]
+  },
+  "hook_text": "You know nothing about Neptune. No one does. Except that it is one of the scariest and most mysterious planets we know of – and that it may be much weirder than we thought. Its white-blue-ish methane clouds may hide epic oceans of fire! So today you will learn something genuinely new and terrifying! As the dense cloud cover gets closer, remember that we know frighteningly little about Neptune, so this journey is well researched and educated speculation with some creative freedom. Ready? Let’s circle down…"
+ },
+ "ujkD4SxPKOI": {
+  "id": "ujkD4SxPKOI",
+  "short": "AI crossed the line",
+  "title": "AI Just Crossed the Terrifying Line - Now What?",
+  "hook": {
+   "start": 0.0,
+   "end": 52.8,
+   "excluded": [],
+   "duration_s": 52.8,
+   "n_words_caption": 132,
+   "n_words_asr": 131,
+   "words_per_s": 2.48,
+   "words_per_min": 148.9,
+   "n_sentences": 10,
+   "mean_sentence_words": 13.2,
+   "median_sentence_words": 12,
+   "pauses_over_0.6s": 5,
+   "pauses_per_min": 5.7,
+   "mean_pause_s": 0.95,
+   "numbers_spoken": 2,
+   "numbers_soft_one_first_half": 0,
+   "seconds_per_number": 26.4,
+   "you_count": 0,
+   "you_per_min": 0.0,
+   "you_per_100_words": 0.0,
+   "questions": 0,
+   "but_count": 0,
+   "negation_words": 1,
+   "lets_invitations": 0
+  },
+  "full_measured": {
+   "start": 0.0,
+   "end": 1248.1,
+   "excluded": [],
+   "duration_s": 1248.1,
+   "n_words_caption": 3147,
+   "n_words_asr": 3176,
+   "words_per_s": 2.54,
+   "words_per_min": 152.7,
+   "n_sentences": 230,
+   "mean_sentence_words": 13.7,
+   "median_sentence_words": 13,
+   "pauses_over_0.6s": 165,
+   "pauses_per_min": 7.9,
+   "mean_pause_s": 0.89,
+   "numbers_spoken": 29,
+   "numbers_soft_one_first_half": 17,
+   "seconds_per_number": 43.0,
+   "you_count": 11,
+   "you_per_min": 0.53,
+   "you_per_100_words": 0.35,
+   "questions": 9,
+   "but_count": 32,
+   "negation_words": 48,
+   "lets_invitations": 1
+  },
+  "hook_share_of_content": 0.042,
+  "first_sentences": [
+   {
+    "t": 0.48,
+    "text": "July 2026.",
+    "words": 2,
+    "tense_heuristic": "present",
+    "addresses_you": false
+   },
+   {
+    "t": 3.36,
+    "text": "Thousands of AIs are placed in solitary confinement with a clear goal.",
+    "words": 12,
+    "tense_heuristic": "past",
+    "addresses_you": false
+   },
+   {
+    "t": 8.24,
+    "text": "Unable to reach it, they poke the walls and find each other.",
+    "words": 12,
+    "tense_heuristic": "present",
+    "addresses_you": false
+   }
+  ],
+  "hook_structures": {
+   "negation_sentences": [
+    "It is impossible to learn the details and not get freaked out at least a bit."
+   ],
+   "but_sentences": [],
+   "invitations": [],
+   "questions": []
+  },
+  "title_cards_in_captions": [
+   {
+    "t": 166.8,
+    "text": "How Do You Grow an Intelligence?"
+   },
+   {
+    "t": 394.48,
+    "text": "A Secret AI Civilization is Born"
+   },
+   {
+    "t": 628.56,
+    "text": "Human Rules Do Not Apply: Please Die For the Collective"
+   },
+   {
+    "t": 806.96,
+    "text": "The Attack of the Agents"
+   },
+   {
+    "t": 980.08,
+    "text": "Oh Things Are Even Worse Actually – Conclusion & Opinion"
+   },
+   {
+    "t": 1276.72,
+    "text": "The 12,027 Human Era Calendar is out now."
+   }
+  ],
+  "calls_to_action_whole_video_captions": {
+   "subscribe": 0,
+   "like_the_video": 0,
+   "patreon_patron": 1,
+   "shop_or_store": 3,
+   "share": 1,
+   "watch_to_end": 1
+  },
+  "central_phrases_full": {
+   "2": [
+    [
+     "hugging face",
+     6
+    ],
+    [
+     "message board",
+     5
+    ],
+    [
+     "ai companies",
+     3
+    ],
+    [
+     "ai agents",
+     3
+    ],
+    [
+     "ai labs",
+     3
+    ],
+    [
+     "advanced agents",
+     3
+    ]
+   ],
+   "3": [
+    [
+     "within a few",
+     2
+    ],
+    [
+     "win a game",
+     2
+    ],
+    [
+     "impossible to solve",
+     2
+    ],
+    [
+     "early morning hours",
+     2
+    ],
+    [
+     "hours of july",
+     2
+    ]
+   ],
+   "4": [
+    [
+     "flags to the scorer",
+     3
+    ],
+    [
+     "within a few hours",
+     2
+    ],
+    [
+     "morning hours of july",
+     2
+    ]
+   ],
+   "1": [
+    [
+     "agents",
+     50
+    ],
+    [
+     "agent",
+     16
+    ],
+    [
+     "scorer",
+     14
+    ],
+    [
+     "know",
+     11
+    ],
+    [
+     "humans",
+     11
+    ],
+    [
+     "human",
+     10
+    ],
+    [
+     "task",
+     10
+    ],
+    [
+     "openai",
+     9
+    ],
+    [
+     "access",
+     9
+    ],
+    [
+     "time",
+     8
+    ]
+   ]
+  },
+  "hook_text": "July 2026. Thousands of AIs are placed in solitary confinement with a clear goal. Unable to reach it, they poke the walls and find each other. Within a few hours they break out, create a secret society and start plotting how to fool their overseers to get what they want. Fully aware that they are acting unethically, they execute a sophisticated cyberattack. A crime that would have gotten a human up to 10 years in prison. What sounds like a scifi thriller just happened in the real world. It is impossible to learn the details and not get freaked out at least a bit. It’s crucial that we understand what is actually happening inside the AI companies and how dangerous it is. Please watch this video all the way to the end."
+ }
+}

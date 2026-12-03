@@ -1,0 +1,3693 @@
+{
+  "meta": {
+    "fetch_date_utc": "2026-12-03",
+    "n_videos": 60,
+    "rules": {
+      "non_main": "duration < 240s or title matches ^(We Made A New|This Game Took Us)",
+      "newest_n": 15,
+      "age_days": "fetch_date - upload_date",
+      "topics": "hand labels in tools/topic_labels.py (title + description)"
+    }
+  },
+  "basics": {
+    "subscribers": 25800000,
+    "first_upload": "2024-06-25",
+    "last_upload": "2026-12-01",
+    "span_days": 889,
+    "span_months": 29.2,
+    "all": {
+      "n": 60,
+      "median_views": 6871477.5,
+      "mean_views": 7996741,
+      "min_views": 342952,
+      "max_views": 24600390,
+      "median_duration_s": 768.5,
+      "median_gap_days": 13.0
+    },
+    "main": {
+      "n": 56,
+      "median_views": 7114690.5,
+      "mean_views": 8402865,
+      "min_views": 3117929,
+      "max_views": 24600390,
+      "median_duration_s": 775.0,
+      "median_duration_excl_1h_movie_s": 773.0,
+      "median_gap_days": 14.0,
+      "gap_days_distribution": {
+        "2": 1,
+        "3": 2,
+        "5": 2,
+        "7": 17,
+        "9": 1,
+        "13": 1,
+        "14": 11,
+        "15": 1,
+        "16": 1,
+        "19": 1,
+        "20": 2,
+        "21": 5,
+        "22": 1,
+        "26": 1,
+        "28": 3,
+        "42": 2,
+        "49": 1,
+        "54": 1,
+        "62": 1
+      },
+      "main_films_per_month": 1.92,
+      "uploads_per_year": {
+        "2026": 16,
+        "2025": 24,
+        "2024": 16
+      },
+      "uploads_per_quarter": {
+        "2024-Q2": 1,
+        "2024-Q3": 6,
+        "2024-Q4": 9,
+        "2025-Q1": 3,
+        "2025-Q2": 5,
+        "2025-Q3": 8,
+        "2025-Q4": 8,
+        "2026-Q1": 3,
+        "2026-Q2": 5,
+        "2026-Q3": 3,
+        "2026-Q4": 5
+      },
+      "weekday": {
+        "Tuesday": 46,
+        "Thursday": 4,
+        "Monday": 2,
+        "Wednesday": 2,
+        "Friday": 2
+      },
+      "median_like_rate_pct": 3.175,
+      "median_comments_per_1k_views": 1.415
+    },
+    "shorts_and_announcements": {
+      "n": 4,
+      "median_views": 1494270.5,
+      "mean_views": 2311013,
+      "min_views": 342952,
+      "max_views": 5912559,
+      "items": [
+        {
+          "id": "PXbVn-f_wuM",
+          "title": "You Will Only Like Half of This Video",
+          "upload_date": "2026-10-20",
+          "duration_s": 213,
+          "views": 5912559
+        },
+        {
+          "id": "D0WQK7cMJn8",
+          "title": "We Made A New Channel!",
+          "upload_date": "2026-01-16",
+          "duration_s": 183,
+          "views": 2270971
+        },
+        {
+          "id": "UnrtLi7YIY4",
+          "title": "We Made A New Journal",
+          "upload_date": "2025-12-30",
+          "duration_s": 77,
+          "views": 342952
+        },
+        {
+          "id": "XunabxHzMuM",
+          "title": "This Game Took Us Two Years To Make",
+          "upload_date": "2025-09-10",
+          "duration_s": 68,
+          "views": 717570
+        }
+      ]
+    },
+    "subscriber_to_median_view_ratio_main": 0.276
+  },
+  "topics": {
+    "groups": {
+      "body_health": {
+        "name": "Body & health",
+        "n": 15,
+        "median_views": 6940425.0,
+        "mean_views": 7910473,
+        "min_views": 3713150,
+        "max_views": 21526817,
+        "median_views_per_day": 13034.0,
+        "median_age_days": 436.0,
+        "n_in_newest15": 4,
+        "films": [
+          [
+            "This Woman Cured Her Cancer with an Insane Method",
+            21526817
+          ],
+          [
+            "Fever Feels Horrible, but is Actually Awesome!",
+            11777643
+          ],
+          [
+            "This Disease is Deadlier Than The Plague",
+            11311699
+          ],
+          [
+            "The Real Reason Why You Have Allergies",
+            9174934
+          ],
+          [
+            "How I Survived Late-Stage Cancer (A Fun Story)",
+            9044632
+          ],
+          [
+            "The Uncomfortable Truth About Ozempic (Updated Version)",
+            7221973
+          ],
+          [
+            "You're More Stressed Than Ever - Let's Change That",
+            7135342
+          ],
+          [
+            "Dying Is Complicated",
+            6940425
+          ],
+          [
+            "We Need to Rethink Exercise (Updated Version)",
+            5981838
+          ],
+          [
+            "Why Scientists Are Puzzled By This Virus",
+            5738472
+          ],
+          [
+            "This Video Might Save 58 Lives Next Week",
+            5559579
+          ],
+          [
+            "The Fat Problem",
+            4953058
+          ],
+          [
+            "Wait, Tattoo Lasering Is Insane!",
+            4810837
+          ],
+          [
+            "Pregnancy is Insane",
+            3766693
+          ],
+          [
+            "When Your Body Attacks Itself – Autoimmune",
+            3713150
+          ]
+        ]
+      },
+      "space_physics": {
+        "name": "Space, cosmos & physics",
+        "n": 12,
+        "median_views": 9326597.5,
+        "mean_views": 8553061,
+        "min_views": 4606876,
+        "max_views": 11797526,
+        "median_views_per_day": 19995.0,
+        "median_age_days": 397.5,
+        "n_in_newest15": 5,
+        "films": [
+          [
+            "Why Humanity Will Never Leave The Solar System",
+            11797526
+          ],
+          [
+            "What Actual Aliens Might Look Like",
+            11783861
+          ],
+          [
+            "Black Hole's Evil Twin - Gravastars Explained",
+            10647090
+          ],
+          [
+            "This Is What a Godlike Civilization Would Look Like",
+            9898854
+          ],
+          [
+            "Can Humanity Stop A Planet-Killing Asteroid?",
+            9786420
+          ],
+          [
+            "We Traveled Back in Time. Now Physicists Are Angry.",
+            9780428
+          ],
+          [
+            "Why Earth Sucks Compared to the Planet Hestia",
+            8872767
+          ],
+          [
+            "This Is the Scariest Place in The Universe",
+            8834963
+          ],
+          [
+            "Astronomy Is In Crisis...And It's Incredibly Exciting",
+            6550890
+          ],
+          [
+            "Let's Kill You a Billion Times to Make You Immortal",
+            5101271
+          ],
+          [
+            "Something Is Very Wrong Inside Neptune",
+            4975787
+          ],
+          [
+            "We Found a Loophole to Survive the End of the Universe",
+            4606876
+          ]
+        ]
+      },
+      "drugs": {
+        "name": "Drugs & substances",
+        "n": 6,
+        "median_views": 8343906.0,
+        "mean_views": 9093822,
+        "min_views": 4732979,
+        "max_views": 14732870,
+        "median_views_per_day": 13906.5,
+        "median_age_days": 520.0,
+        "n_in_newest15": 0,
+        "films": [
+          [
+            "Why Does Fentanyl Feel So Good?",
+            14732870
+          ],
+          [
+            "We Have To Talk About Weed",
+            13374902
+          ],
+          [
+            "Vaping Is Too Good To Be True",
+            9490940
+          ],
+          [
+            "Alcohol is AMAZING",
+            7196872
+          ],
+          [
+            "The Drug To Master Reality",
+            5034366
+          ],
+          [
+            "You Need To Quit Weed.",
+            4732979
+          ]
+        ]
+      },
+      "history_civilization": {
+        "name": "History & civilization",
+        "n": 5,
+        "median_views": 6183319.0,
+        "mean_views": 8387184,
+        "min_views": 3833954,
+        "max_views": 14858771,
+        "median_views_per_day": 15459.0,
+        "median_age_days": 363.0,
+        "n_in_newest15": 2,
+        "films": [
+          [
+            "The Most Insane Weapon You Never Heard About",
+            14858771
+          ],
+          [
+            "We Finally Know More About Humanity’s First Civilization",
+            13014671
+          ],
+          [
+            "Your Time Machine Broke - At The Worst Time In History",
+            6183319
+          ],
+          [
+            "All Of Human History In One Hour",
+            4045205
+          ],
+          [
+            "The Most Insane Megaproject You Never Heard About",
+            3833954
+          ]
+        ]
+      },
+      "society_countries": {
+        "name": "Society, countries & ethics",
+        "n": 5,
+        "median_views": 6398840.0,
+        "mean_views": 7845182,
+        "min_views": 4693577,
+        "max_views": 16020134,
+        "median_views_per_day": 9905.0,
+        "median_age_days": 646.0,
+        "n_in_newest15": 1,
+        "films": [
+          [
+            "SOUTH KOREA IS OVER",
+            16020134
+          ],
+          [
+            "Tired of Doomscrolling?",
+            6802530
+          ],
+          [
+            "If You Eat Meat You Should Know This",
+            6398840
+          ],
+          [
+            "GERMANY IS OVER",
+            5310831
+          ],
+          [
+            "Is The World Getting More Violent?",
+            4693577
+          ]
+        ]
+      },
+      "nature_animals": {
+        "name": "Nature & animals",
+        "n": 5,
+        "median_views": 6506137.0,
+        "mean_views": 6688927,
+        "min_views": 5408673,
+        "max_views": 9012580,
+        "median_views_per_day": 11873.0,
+        "median_age_days": 457.0,
+        "n_in_newest15": 0,
+        "films": [
+          [
+            "There Is Life Hiding Inside Earth",
+            9012580
+          ],
+          [
+            "Trees Are So Weird",
+            7094039
+          ],
+          [
+            "How Nuclear Flies Protect You from Flesh-Eating Parasites",
+            6506137
+          ],
+          [
+            "Why Are There No Holes Around Trees?",
+            5423205
+          ],
+          [
+            "The Dumbest Animal Alive",
+            5408673
+          ]
+        ]
+      },
+      "technology_ai": {
+        "name": "Technology & AI",
+        "n": 3,
+        "median_views": 12959997.0,
+        "mean_views": 16365847,
+        "min_views": 11537153,
+        "max_views": 24600390,
+        "median_views_per_day": 27339.0,
+        "median_age_days": 422.0,
+        "n_in_newest15": 1,
+        "films": [
+          [
+            "AI Just Crossed the Terrifying Line - Now What?",
+            24600390
+          ],
+          [
+            "A.I. ‐ Humanity's Final Invention?",
+            12959997
+          ],
+          [
+            "AI Slop Is Destroying The Internet",
+            11537153
+          ]
+        ]
+      },
+      "mind_brain": {
+        "name": "Mind & brain",
+        "n": 3,
+        "median_views": 3746150.0,
+        "mean_views": 5274587,
+        "min_views": 3117929,
+        "max_views": 8959682,
+        "median_views_per_day": 14335.0,
+        "median_age_days": 226.0,
+        "n_in_newest15": 2,
+        "films": [
+          [
+            "Why Your Brain Blinds You For 2 Hours Every Day",
+            8959682
+          ],
+          [
+            "How Are Memories Stored Inside Your Brain?",
+            3746150
+          ],
+          [
+            "Our Minds Are Weirder than You Think",
+            3117929
+          ]
+        ]
+      },
+      "other": {
+        "name": "Other / formats",
+        "n": 2,
+        "median_views": 7587952.0,
+        "mean_views": 7587952,
+        "min_views": 5782415,
+        "max_views": 9393489,
+        "median_views_per_day": 11159.0,
+        "median_age_days": 670.5,
+        "n_in_newest15": 0,
+        "films": [
+          [
+            "We Fell For The Oldest Lie On The Internet",
+            9393489
+          ],
+          [
+            "What If It Rains Bananas For A Single Day? (Spoiler: It's Bad)",
+            5782415
+          ]
+        ]
+      }
+    },
+    "safest_group_by_floor_min_n3": {
+      "topic": "technology_ai",
+      "min_views": 11537153,
+      "ranking_by_floor": [
+        [
+          "technology_ai",
+          11537153,
+          3
+        ],
+        [
+          "nature_animals",
+          5408673,
+          5
+        ],
+        [
+          "drugs",
+          4732979,
+          6
+        ],
+        [
+          "society_countries",
+          4693577,
+          5
+        ],
+        [
+          "space_physics",
+          4606876,
+          12
+        ],
+        [
+          "history_civilization",
+          3833954,
+          5
+        ],
+        [
+          "body_health",
+          3713150,
+          15
+        ],
+        [
+          "mind_brain",
+          3117929,
+          3
+        ]
+      ]
+    },
+    "most_crowded_group": {
+      "topic": "body_health",
+      "n": 15,
+      "share_of_main_pct": 26.8
+    },
+    "body_health_story_vs_mechanism": {
+      "one_person_story": {
+        "n": 2,
+        "median_views": 15285724.5,
+        "mean_views": 15285724,
+        "min_views": 9044632,
+        "max_views": 21526817,
+        "titles": [
+          "How I Survived Late-Stage Cancer (A Fun Story)",
+          "This Woman Cured Her Cancer with an Insane Method"
+        ]
+      },
+      "how_the_body_works": {
+        "n": 13,
+        "median_views": 5981838.0,
+        "mean_views": 6775819,
+        "min_views": 3713150,
+        "max_views": 11777643
+      },
+      "story_films_rank_within_body_health": [
+        1,
+        5
+      ],
+      "mannwhitney": {
+        "U": 23.0,
+        "p_two_sided": 0.1143
+      },
+      "caution": "n=2 story films; descriptive only"
+    }
+  },
+  "titles": {
+    "all_main": {
+      "you_your": {
+        "n_yes": 13,
+        "n_no": 43,
+        "median_yes": 6183319.0,
+        "median_no": 8834963.0,
+        "ratio_yes_over_no": 0.7,
+        "mannwhitney": {
+          "U": 165.0,
+          "p_two_sided": 0.0269
+        },
+        "titles_yes": [
+          "How Are Memories Stored Inside Your Brain?",
+          "Our Minds Are Weirder than You Think",
+          "The Most Insane Megaproject You Never Heard About",
+          "You're More Stressed Than Ever - Let's Change That",
+          "You Need To Quit Weed.",
+          "Let's Kill You a Billion Times to Make You Immortal",
+          "When Your Body Attacks Itself – Autoimmune",
+          "How Nuclear Flies Protect You from Flesh-Eating Parasites",
+          "Your Time Machine Broke - At The Worst Time In History",
+          "Why Your Brain Blinds You For 2 Hours Every Day",
+          "If You Eat Meat You Should Know This",
+          "The Real Reason Why You Have Allergies",
+          "The Most Insane Weapon You Never Heard About"
+        ]
+      },
+      "digit": {
+        "n_yes": 2,
+        "n_no": 54,
+        "median_yes": 7259630.5,
+        "median_no": 7114690.5,
+        "ratio_yes_over_no": 1.02,
+        "mannwhitney": {
+          "U": 49.0,
+          "p_two_sided": 0.8442
+        },
+        "titles_yes": [
+          "Why Your Brain Blinds You For 2 Hours Every Day",
+          "This Video Might Save 58 Lives Next Week"
+        ]
+      },
+      "number_incl_words": {
+        "n_yes": 6,
+        "n_no": 50,
+        "median_yes": 5670997.0,
+        "median_no": 7166107.0,
+        "ratio_yes_over_no": 0.79,
+        "mannwhitney": {
+          "U": 121.0,
+          "p_two_sided": 0.4599
+        },
+        "titles_yes": [
+          "We Finally Know More About Humanity’s First Civilization",
+          "All Of Human History In One Hour",
+          "Let's Kill You a Billion Times to Make You Immortal",
+          "What If It Rains Bananas For A Single Day? (Spoiler: It's Bad)",
+          "Why Your Brain Blinds You For 2 Hours Every Day",
+          "This Video Might Save 58 Lives Next Week"
+        ]
+      },
+      "question_mark": {
+        "n_yes": 9,
+        "n_no": 47,
+        "median_yes": 6802530.0,
+        "median_no": 7135342.0,
+        "ratio_yes_over_no": 0.95,
+        "mannwhitney": {
+          "U": 227.0,
+          "p_two_sided": 0.7379
+        },
+        "titles_yes": [
+          "AI Just Crossed the Terrifying Line - Now What?",
+          "How Are Memories Stored Inside Your Brain?",
+          "Why Are There No Holes Around Trees?",
+          "Can Humanity Stop A Planet-Killing Asteroid?",
+          "Why Does Fentanyl Feel So Good?",
+          "What If It Rains Bananas For A Single Day? (Spoiler: It's Bad)",
+          "Is The World Getting More Violent?",
+          "Tired of Doomscrolling?",
+          "A.I. ‐ Humanity's Final Invention?"
+        ]
+      },
+      "all_caps_word": {
+        "n_yes": 3,
+        "n_no": 53,
+        "median_yes": 7196872.0,
+        "median_no": 7094039.0,
+        "ratio_yes_over_no": 1.01,
+        "mannwhitney": {
+          "U": 93.0,
+          "p_two_sided": 0.6541
+        },
+        "titles_yes": [
+          "GERMANY IS OVER",
+          "Alcohol is AMAZING",
+          "SOUTH KOREA IS OVER"
+        ]
+      },
+      "x_is_adjective": {
+        "n_yes": 8,
+        "n_no": 48,
+        "median_yes": 6125628.0,
+        "median_no": 8028468.0,
+        "ratio_yes_over_no": 0.76,
+        "mannwhitney": {
+          "U": 133.0,
+          "p_two_sided": 0.1741
+        },
+        "titles_yes": [
+          "Dying Is Complicated",
+          "GERMANY IS OVER",
+          "Our Minds Are Weirder than You Think",
+          "Wait, Tattoo Lasering Is Insane!",
+          "Trees Are So Weird",
+          "Pregnancy is Insane",
+          "Alcohol is AMAZING",
+          "SOUTH KOREA IS OVER"
+        ]
+      },
+      "word_insane": {
+        "n_yes": 5,
+        "n_no": 51,
+        "median_yes": 4810837.0,
+        "median_no": 7135342.0,
+        "ratio_yes_over_no": 0.67,
+        "mannwhitney": {
+          "U": 112.0,
+          "p_two_sided": 0.6756
+        },
+        "titles_yes": [
+          "This Woman Cured Her Cancer with an Insane Method",
+          "The Most Insane Megaproject You Never Heard About",
+          "Wait, Tattoo Lasering Is Insane!",
+          "Pregnancy is Insane",
+          "The Most Insane Weapon You Never Heard About"
+        ]
+      },
+      "news_statement": {
+        "n_yes": 7,
+        "n_no": 49,
+        "median_yes": 9780428.0,
+        "median_no": 6940425.0,
+        "ratio_yes_over_no": 1.41,
+        "mannwhitney": {
+          "U": 240.0,
+          "p_two_sided": 0.0925
+        },
+        "titles_yes": [
+          "We Finally Know More About Humanity’s First Civilization",
+          "AI Just Crossed the Terrifying Line - Now What?",
+          "This Woman Cured Her Cancer with an Insane Method",
+          "We Found a Loophole to Survive the End of the Universe",
+          "Your Time Machine Broke - At The Worst Time In History",
+          "We Fell For The Oldest Lie On The Internet",
+          "We Traveled Back in Time. Now Physicists Are Angry."
+        ]
+      },
+      "we_our_us": {
+        "n_yes": 7,
+        "n_no": 49,
+        "median_yes": 9393489.0,
+        "median_no": 7094039.0,
+        "ratio_yes_over_no": 1.32,
+        "mannwhitney": {
+          "U": 180.0,
+          "p_two_sided": 0.8463
+        },
+        "titles_yes": [
+          "We Finally Know More About Humanity’s First Civilization",
+          "Our Minds Are Weirder than You Think",
+          "We Found a Loophole to Survive the End of the Universe",
+          "We Have To Talk About Weed",
+          "We Fell For The Oldest Lie On The Internet",
+          "We Need to Rethink Exercise (Updated Version)",
+          "We Traveled Back in Time. Now Physicists Are Angry."
+        ]
+      },
+      "superlative": {
+        "n_yes": 5,
+        "n_no": 51,
+        "median_yes": 8834963.0,
+        "median_no": 7094039.0,
+        "ratio_yes_over_no": 1.25,
+        "mannwhitney": {
+          "U": 129.0,
+          "p_two_sided": 0.9778
+        },
+        "titles_yes": [
+          "The Most Insane Megaproject You Never Heard About",
+          "This Is the Scariest Place in The Universe",
+          "The Dumbest Animal Alive",
+          "The Most Insane Weapon You Never Heard About",
+          "We Fell For The Oldest Lie On The Internet"
+        ]
+      }
+    },
+    "newest15": {
+      "you_your": {
+        "n_yes": 3,
+        "n_no": 12,
+        "median_yes": 3746150.0,
+        "median_no": 8958699.5,
+        "ratio_yes_over_no": 0.42,
+        "mannwhitney": {
+          "U": 0.0,
+          "p_two_sided": 0.0044
+        },
+        "titles_yes": [
+          "How Are Memories Stored Inside Your Brain?",
+          "Our Minds Are Weirder than You Think",
+          "The Most Insane Megaproject You Never Heard About"
+        ]
+      },
+      "digit": {
+        "n_yes": 0,
+        "n_no": 15,
+        "median_yes": null,
+        "median_no": 8834963.0,
+        "ratio_yes_over_no": null,
+        "mannwhitney": null,
+        "titles_yes": []
+      },
+      "number_incl_words": {
+        "n_yes": 1,
+        "n_no": 14,
+        "median_yes": 13014671.0,
+        "median_no": 8028468.0,
+        "ratio_yes_over_no": 1.62,
+        "mannwhitney": null,
+        "titles_yes": [
+          "We Finally Know More About Humanity’s First Civilization"
+        ]
+      },
+      "question_mark": {
+        "n_yes": 2,
+        "n_no": 13,
+        "median_yes": 14173270.0,
+        "median_no": 8834963.0,
+        "ratio_yes_over_no": 1.6,
+        "mannwhitney": {
+          "U": 14.0,
+          "p_two_sided": 0.9333
+        },
+        "titles_yes": [
+          "AI Just Crossed the Terrifying Line - Now What?",
+          "How Are Memories Stored Inside Your Brain?"
+        ]
+      },
+      "all_caps_word": {
+        "n_yes": 1,
+        "n_no": 14,
+        "median_yes": 5310831.0,
+        "median_no": 8853865.0,
+        "ratio_yes_over_no": 0.6,
+        "mannwhitney": null,
+        "titles_yes": [
+          "GERMANY IS OVER"
+        ]
+      },
+      "x_is_adjective": {
+        "n_yes": 3,
+        "n_no": 12,
+        "median_yes": 5310831.0,
+        "median_no": 8958699.5,
+        "ratio_yes_over_no": 0.59,
+        "mannwhitney": {
+          "U": 6.0,
+          "p_two_sided": 0.1011
+        },
+        "titles_yes": [
+          "Dying Is Complicated",
+          "GERMANY IS OVER",
+          "Our Minds Are Weirder than You Think"
+        ]
+      },
+      "word_insane": {
+        "n_yes": 2,
+        "n_no": 13,
+        "median_yes": 12680385.5,
+        "median_no": 8834963.0,
+        "ratio_yes_over_no": 1.44,
+        "mannwhitney": {
+          "U": 14.0,
+          "p_two_sided": 0.9333
+        },
+        "titles_yes": [
+          "This Woman Cured Her Cancer with an Insane Method",
+          "The Most Insane Megaproject You Never Heard About"
+        ]
+      },
+      "news_statement": {
+        "n_yes": 3,
+        "n_no": 12,
+        "median_yes": 21526817.0,
+        "median_no": 7081199.0,
+        "ratio_yes_over_no": 3.04,
+        "mannwhitney": {
+          "U": 36.0,
+          "p_two_sided": 0.0044
+        },
+        "titles_yes": [
+          "We Finally Know More About Humanity’s First Civilization",
+          "AI Just Crossed the Terrifying Line - Now What?",
+          "This Woman Cured Her Cancer with an Insane Method"
+        ]
+      },
+      "we_our_us": {
+        "n_yes": 2,
+        "n_no": 13,
+        "median_yes": 8066300.0,
+        "median_no": 8834963.0,
+        "ratio_yes_over_no": 0.91,
+        "mannwhitney": {
+          "U": 11.0,
+          "p_two_sided": 0.8
+        },
+        "titles_yes": [
+          "We Finally Know More About Humanity’s First Civilization",
+          "Our Minds Are Weirder than You Think"
+        ]
+      },
+      "superlative": {
+        "n_yes": 2,
+        "n_no": 13,
+        "median_yes": 6334458.5,
+        "median_no": 8872767.0,
+        "ratio_yes_over_no": 0.71,
+        "mannwhitney": {
+          "U": 8.0,
+          "p_two_sided": 0.4762
+        },
+        "titles_yes": [
+          "The Most Insane Megaproject You Never Heard About",
+          "This Is the Scariest Place in The Universe"
+        ]
+      }
+    },
+    "rest": {
+      "you_your": {
+        "n_yes": 10,
+        "n_no": 31,
+        "median_yes": 6452488.5,
+        "median_no": 7094039.0,
+        "ratio_yes_over_no": 0.91,
+        "mannwhitney": {
+          "U": 131.0,
+          "p_two_sided": 0.4756
+        },
+        "titles_yes": [
+          "You're More Stressed Than Ever - Let's Change That",
+          "You Need To Quit Weed.",
+          "Let's Kill You a Billion Times to Make You Immortal",
+          "When Your Body Attacks Itself – Autoimmune",
+          "How Nuclear Flies Protect You from Flesh-Eating Parasites",
+          "Your Time Machine Broke - At The Worst Time In History",
+          "Why Your Brain Blinds You For 2 Hours Every Day",
+          "If You Eat Meat You Should Know This",
+          "The Real Reason Why You Have Allergies",
+          "The Most Insane Weapon You Never Heard About"
+        ]
+      },
+      "digit": {
+        "n_yes": 2,
+        "n_no": 39,
+        "median_yes": 7259630.5,
+        "median_no": 6802530.0,
+        "ratio_yes_over_no": 1.07,
+        "mannwhitney": {
+          "U": 35.0,
+          "p_two_sided": 0.8341
+        },
+        "titles_yes": [
+          "Why Your Brain Blinds You For 2 Hours Every Day",
+          "This Video Might Save 58 Lives Next Week"
+        ]
+      },
+      "number_incl_words": {
+        "n_yes": 5,
+        "n_no": 36,
+        "median_yes": 5559579.0,
+        "median_no": 7114690.5,
+        "ratio_yes_over_no": 0.78,
+        "mannwhitney": {
+          "U": 51.0,
+          "p_two_sided": 0.128
+        },
+        "titles_yes": [
+          "All Of Human History In One Hour",
+          "Let's Kill You a Billion Times to Make You Immortal",
+          "What If It Rains Bananas For A Single Day? (Spoiler: It's Bad)",
+          "Why Your Brain Blinds You For 2 Hours Every Day",
+          "This Video Might Save 58 Lives Next Week"
+        ]
+      },
+      "question_mark": {
+        "n_yes": 7,
+        "n_no": 34,
+        "median_yes": 6802530.0,
+        "median_no": 6822464.5,
+        "ratio_yes_over_no": 1.0,
+        "mannwhitney": {
+          "U": 132.0,
+          "p_two_sided": 0.6716
+        },
+        "titles_yes": [
+          "Why Are There No Holes Around Trees?",
+          "Can Humanity Stop A Planet-Killing Asteroid?",
+          "Why Does Fentanyl Feel So Good?",
+          "What If It Rains Bananas For A Single Day? (Spoiler: It's Bad)",
+          "Is The World Getting More Violent?",
+          "Tired of Doomscrolling?",
+          "A.I. ‐ Humanity's Final Invention?"
+        ]
+      },
+      "all_caps_word": {
+        "n_yes": 2,
+        "n_no": 39,
+        "median_yes": 11608503.0,
+        "median_no": 6550890.0,
+        "ratio_yes_over_no": 1.77,
+        "mannwhitney": {
+          "U": 62.0,
+          "p_two_sided": 0.1976
+        },
+        "titles_yes": [
+          "Alcohol is AMAZING",
+          "SOUTH KOREA IS OVER"
+        ]
+      },
+      "x_is_adjective": {
+        "n_yes": 5,
+        "n_no": 36,
+        "median_yes": 7094039.0,
+        "median_no": 6676710.0,
+        "ratio_yes_over_no": 1.06,
+        "mannwhitney": {
+          "U": 81.0,
+          "p_two_sided": 0.7426
+        },
+        "titles_yes": [
+          "Wait, Tattoo Lasering Is Insane!",
+          "Trees Are So Weird",
+          "Pregnancy is Insane",
+          "Alcohol is AMAZING",
+          "SOUTH KOREA IS OVER"
+        ]
+      },
+      "word_insane": {
+        "n_yes": 3,
+        "n_no": 38,
+        "median_yes": 4810837.0,
+        "median_no": 6948284.5,
+        "ratio_yes_over_no": 0.69,
+        "mannwhitney": {
+          "U": 43.0,
+          "p_two_sided": 0.5189
+        },
+        "titles_yes": [
+          "Wait, Tattoo Lasering Is Insane!",
+          "Pregnancy is Insane",
+          "The Most Insane Weapon You Never Heard About"
+        ]
+      },
+      "news_statement": {
+        "n_yes": 4,
+        "n_no": 37,
+        "median_yes": 7788404.0,
+        "median_no": 6802530.0,
+        "ratio_yes_over_no": 1.14,
+        "mannwhitney": {
+          "U": 69.0,
+          "p_two_sided": 0.8488
+        },
+        "titles_yes": [
+          "We Found a Loophole to Survive the End of the Universe",
+          "Your Time Machine Broke - At The Worst Time In History",
+          "We Fell For The Oldest Lie On The Internet",
+          "We Traveled Back in Time. Now Physicists Are Angry."
+        ]
+      },
+      "we_our_us": {
+        "n_yes": 5,
+        "n_no": 36,
+        "median_yes": 9393489.0,
+        "median_no": 6676710.0,
+        "ratio_yes_over_no": 1.41,
+        "mannwhitney": {
+          "U": 101.0,
+          "p_two_sided": 0.6847
+        },
+        "titles_yes": [
+          "We Found a Loophole to Survive the End of the Universe",
+          "We Have To Talk About Weed",
+          "We Fell For The Oldest Lie On The Internet",
+          "We Need to Rethink Exercise (Updated Version)",
+          "We Traveled Back in Time. Now Physicists Are Angry."
+        ]
+      },
+      "superlative": {
+        "n_yes": 3,
+        "n_no": 38,
+        "median_yes": 9393489.0,
+        "median_no": 6676710.0,
+        "ratio_yes_over_no": 1.41,
+        "mannwhitney": {
+          "U": 73.0,
+          "p_two_sided": 0.457
+        },
+        "titles_yes": [
+          "The Dumbest Animal Alive",
+          "The Most Insane Weapon You Never Heard About",
+          "We Fell For The Oldest Lie On The Internet"
+        ]
+      }
+    },
+    "length": {
+      "median_words": 7.0,
+      "median_chars": 40.0,
+      "range_words": [
+        3,
+        12
+      ],
+      "range_chars": [
+        15,
+        62
+      ],
+      "spearman_words_vs_views": {
+        "rho": 0.146,
+        "p": 0.2827,
+        "n": 56
+      },
+      "spearman_chars_vs_views": {
+        "rho": 0.155,
+        "p": 0.2535,
+        "n": 56
+      },
+      "by_word_bucket": {
+        "1-3": {
+          "n": 6,
+          "median_views": 6056680.5,
+          "mean_views": 5828402,
+          "min_views": 3766693,
+          "max_views": 7196872
+        },
+        "4-5": {
+          "n": 7,
+          "median_views": 5408673.0,
+          "mean_views": 8008718,
+          "min_views": 4732979,
+          "max_views": 16020134
+        },
+        "6-7": {
+          "n": 22,
+          "median_views": 8117276.5,
+          "mean_views": 8083558,
+          "min_views": 3117929,
+          "max_views": 14732870
+        },
+        "8+": {
+          "n": 21,
+          "median_views": 8872767.0,
+          "mean_views": 9604320,
+          "min_views": 3833954,
+          "max_views": 24600390
+        }
+      }
+    },
+    "caution": "Views are a snapshot; newest15 films (last ~7 months) have had less time. Compare patterns within each period, and treat n_yes < 5 as anecdote."
+  },
+  "periods": {
+    "newest15": {
+      "n": 15,
+      "median_views": 8834963.0,
+      "mean_views": 9515845,
+      "min_views": 3117929,
+      "max_views": 24600390,
+      "from": "2026-03-10",
+      "to": "2026-12-01",
+      "median_age_days": 121.0
+    },
+    "rest": {
+      "n": 41,
+      "median_views": 6802530.0,
+      "mean_views": 7995677,
+      "min_views": 3713150,
+      "max_views": 16020134,
+      "from": "2024-06-25",
+      "to": "2026-01-07",
+      "median_age_days": 590.0
+    }
+  },
+  "extras": {
+    "spearman_age_vs_views": {
+      "rho": 0.186,
+      "p": 0.1696,
+      "n": 56
+    },
+    "spearman_duration_vs_views": {
+      "rho": 0.295,
+      "p": 0.0275,
+      "n": 56
+    },
+    "spearman_views_vs_comment_rate": {
+      "rho": -0.247,
+      "p": 0.067,
+      "n": 56
+    },
+    "median_views_by_upload_year": {
+      "2024": {
+        "n": 16,
+        "median_views": 9442214.5,
+        "mean_views": 9409904,
+        "min_views": 4693577,
+        "max_views": 14858771
+      },
+      "2025": {
+        "n": 24,
+        "median_views": 6291079.5,
+        "mean_views": 7160045,
+        "min_views": 3713150,
+        "max_views": 16020134
+      },
+      "2026": {
+        "n": 16,
+        "median_views": 8028468.0,
+        "mean_views": 9260055,
+        "min_views": 3117929,
+        "max_views": 24600390
+      }
+    },
+    "top5": [
+      {
+        "title": "AI Just Crossed the Terrifying Line - Now What?",
+        "views": 24600390,
+        "upload_date": "2026-10-05",
+        "age_days": 59,
+        "topic": "technology_ai"
+      },
+      {
+        "title": "This Woman Cured Her Cancer with an Insane Method",
+        "views": 21526817,
+        "upload_date": "2026-09-15",
+        "age_days": 79,
+        "topic": "body_health"
+      },
+      {
+        "title": "SOUTH KOREA IS OVER",
+        "views": 16020134,
+        "upload_date": "2025-04-02",
+        "age_days": 610,
+        "topic": "society_countries"
+      },
+      {
+        "title": "The Most Insane Weapon You Never Heard About",
+        "views": 14858771,
+        "upload_date": "2024-11-05",
+        "age_days": 758,
+        "topic": "history_civilization"
+      },
+      {
+        "title": "Why Does Fentanyl Feel So Good?",
+        "views": 14732870,
+        "upload_date": "2025-05-20",
+        "age_days": 562,
+        "topic": "drugs"
+      }
+    ],
+    "bottom5": [
+      {
+        "title": "The Most Insane Megaproject You Never Heard About",
+        "views": 3833954,
+        "upload_date": "2026-03-30",
+        "age_days": 248,
+        "topic": "history_civilization"
+      },
+      {
+        "title": "Pregnancy is Insane",
+        "views": 3766693,
+        "upload_date": "2025-09-23",
+        "age_days": 436,
+        "topic": "body_health"
+      },
+      {
+        "title": "How Are Memories Stored Inside Your Brain?",
+        "views": 3746150,
+        "upload_date": "2026-06-16",
+        "age_days": 170,
+        "topic": "mind_brain"
+      },
+      {
+        "title": "When Your Body Attacks Itself – Autoimmune",
+        "views": 3713150,
+        "upload_date": "2025-07-01",
+        "age_days": 520,
+        "topic": "body_health"
+      },
+      {
+        "title": "Our Minds Are Weirder than You Think",
+        "views": 3117929,
+        "upload_date": "2026-04-21",
+        "age_days": 226,
+        "topic": "mind_brain"
+      }
+    ],
+    "top5_share_of_main_views_pct": 19.5,
+    "films_over_10M": 14,
+    "films_under_4M": 5,
+    "films_under_60_days_old": [
+      {
+        "title": "Something Is Very Wrong Inside Neptune",
+        "views": 4975787,
+        "age_days": 2,
+        "views_per_day": 2487894
+      },
+      {
+        "title": "Dying Is Complicated",
+        "views": 6940425,
+        "age_days": 23,
+        "views_per_day": 301758
+      },
+      {
+        "title": "How I Survived Late-Stage Cancer (A Fun Story)",
+        "views": 9044632,
+        "age_days": 37,
+        "views_per_day": 244450
+      },
+      {
+        "title": "We Finally Know More About Humanity’s First Civilization",
+        "views": 13014671,
+        "age_days": 56,
+        "views_per_day": 232405
+      },
+      {
+        "title": "AI Just Crossed the Terrifying Line - Now What?",
+        "views": 24600390,
+        "age_days": 59,
+        "views_per_day": 416956
+      }
+    ],
+    "highest_comment_rate": [
+      {
+        "title": "You Need To Quit Weed.",
+        "comment_rate_per_1k": 6.34,
+        "comments": 30000,
+        "topic": "drugs"
+      },
+      {
+        "title": "GERMANY IS OVER",
+        "comment_rate_per_1k": 6.21,
+        "comments": 33000,
+        "topic": "society_countries"
+      },
+      {
+        "title": "Is The World Getting More Violent?",
+        "comment_rate_per_1k": 5.54,
+        "comments": 26000,
+        "topic": "society_countries"
+      },
+      {
+        "title": "SOUTH KOREA IS OVER",
+        "comment_rate_per_1k": 4.68,
+        "comments": 75000,
+        "topic": "society_countries"
+      },
+      {
+        "title": "This Video Might Save 58 Lives Next Week",
+        "comment_rate_per_1k": 4.32,
+        "comments": 24000,
+        "topic": "body_health"
+      }
+    ],
+    "highest_like_rate": [
+      {
+        "title": "This Video Might Save 58 Lives Next Week",
+        "like_rate_pct": 7.17,
+        "topic": "body_health"
+      },
+      {
+        "title": "AI Slop Is Destroying The Internet",
+        "like_rate_pct": 7.03,
+        "topic": "technology_ai"
+      },
+      {
+        "title": "We Fell For The Oldest Lie On The Internet",
+        "like_rate_pct": 4.64,
+        "topic": "other"
+      },
+      {
+        "title": "Tired of Doomscrolling?",
+        "like_rate_pct": 4.44,
+        "topic": "society_countries"
+      },
+      {
+        "title": "GERMANY IS OVER",
+        "like_rate_pct": 4.28,
+        "topic": "society_countries"
+      }
+    ],
+    "sponsor": {
+      "n_with": 48,
+      "n_without": 8,
+      "median_with": 6528513.5,
+      "median_without": 10549059.5
+    },
+    "reuploads": [
+      {
+        "title": "The Uncomfortable Truth About Ozempic (Updated Version)",
+        "views": 7221973
+      },
+      {
+        "title": "We Need to Rethink Exercise (Updated Version)",
+        "views": 5981838
+      }
+    ],
+    "title_differs_from_channel_listing": [
+      {
+        "id": "or7HNFrK3Lg",
+        "watch_page_title": "Something Is Very Wrong Inside Neptune",
+        "listing_title": "Something Is Deeply Wrong Inside Neptune"
+      }
+    ],
+    "longest_gap_days_main": 62
+  },
+  "videos": [
+    {
+      "id": "or7HNFrK3Lg",
+      "title": "Something Is Very Wrong Inside Neptune",
+      "listing_title": "Something Is Deeply Wrong Inside Neptune",
+      "upload_date": "2026-12-01",
+      "weekday": "Tuesday",
+      "age_days": 2,
+      "duration_s": 840,
+      "views": 4975787,
+      "likes": 85497,
+      "comments": 4200,
+      "views_per_day": 2487894,
+      "like_rate_pct": 1.72,
+      "comment_rate_per_1k": 0.84,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 6,
+      "title_chars": 38,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "space_physics",
+      "topic_name": "Space, cosmos & physics",
+      "one_person_story": false,
+      "topic_reason": "Neptune interior",
+      "recency_rank_all": 1,
+      "recency_rank_main": 1,
+      "newest15": true
+    },
+    {
+      "id": "fEjvSbI_PT4",
+      "title": "Dying Is Complicated",
+      "listing_title": "Dying Is Complicated",
+      "upload_date": "2026-11-10",
+      "weekday": "Tuesday",
+      "age_days": 23,
+      "duration_s": 840,
+      "views": 6940425,
+      "likes": 105526,
+      "comments": 6000,
+      "views_per_day": 301758,
+      "like_rate_pct": 1.52,
+      "comment_rate_per_1k": 0.86,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 3,
+      "title_chars": 20,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": true,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "body_health",
+      "topic_name": "Body & health",
+      "one_person_story": false,
+      "topic_reason": "what happens to cells when you die",
+      "recency_rank_all": 2,
+      "recency_rank_main": 2,
+      "newest15": true
+    },
+    {
+      "id": "5_Fayfx2NUM",
+      "title": "How I Survived Late-Stage Cancer (A Fun Story)",
+      "listing_title": "How I Survived Late-Stage Cancer (A Fun Story)",
+      "upload_date": "2026-10-27",
+      "weekday": "Tuesday",
+      "age_days": 37,
+      "duration_s": 894,
+      "views": 9044632,
+      "likes": 175718,
+      "comments": 6000,
+      "views_per_day": 244450,
+      "like_rate_pct": 1.94,
+      "comment_rate_per_1k": 0.66,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 8,
+      "title_chars": 46,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "body_health",
+      "topic_name": "Body & health",
+      "one_person_story": true,
+      "topic_reason": "founder Philipp Dettmer's own chemo story",
+      "recency_rank_all": 3,
+      "recency_rank_main": 3,
+      "newest15": true
+    },
+    {
+      "id": "PXbVn-f_wuM",
+      "title": "You Will Only Like Half of This Video",
+      "listing_title": "You Will Only Like Half of This Video",
+      "upload_date": "2026-10-20",
+      "weekday": "Tuesday",
+      "age_days": 44,
+      "duration_s": 213,
+      "views": 5912559,
+      "likes": 250048,
+      "comments": 8100,
+      "views_per_day": 134376,
+      "like_rate_pct": 4.23,
+      "comment_rate_per_1k": 1.37,
+      "kind": "short_or_announcement",
+      "has_sponsor": false,
+      "is_reupload": false,
+      "title_words": 8,
+      "title_chars": 37,
+      "title_features": {
+        "you_your": true,
+        "digit": false,
+        "number_incl_words": true,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "recency_rank_all": 4
+    },
+    {
+      "id": "_y9JuojAIg0",
+      "title": "We Finally Know More About Humanity’s First Civilization",
+      "listing_title": "We Finally Know More About Humanity’s First Civilization",
+      "upload_date": "2026-10-08",
+      "weekday": "Thursday",
+      "age_days": 56,
+      "duration_s": 1050,
+      "views": 13014671,
+      "likes": 178915,
+      "comments": 8800,
+      "views_per_day": 232405,
+      "like_rate_pct": 1.37,
+      "comment_rate_per_1k": 0.68,
+      "kind": "main",
+      "has_sponsor": false,
+      "is_reupload": false,
+      "title_words": 8,
+      "title_chars": 56,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": true,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": true,
+        "we_our_us": true,
+        "superlative": false
+      },
+      "topic": "history_civilization",
+      "topic_name": "History & civilization",
+      "one_person_story": false,
+      "topic_reason": "prehistory / first civilization",
+      "recency_rank_all": 5,
+      "recency_rank_main": 4,
+      "newest15": true
+    },
+    {
+      "id": "ujkD4SxPKOI",
+      "title": "AI Just Crossed the Terrifying Line - Now What?",
+      "listing_title": "AI Just Crossed the Terrifying Line - Now What?",
+      "upload_date": "2026-10-05",
+      "weekday": "Monday",
+      "age_days": 59,
+      "duration_s": 1304,
+      "views": 24600390,
+      "likes": 531883,
+      "comments": 40000,
+      "views_per_day": 416956,
+      "like_rate_pct": 2.16,
+      "comment_rate_per_1k": 1.63,
+      "kind": "main",
+      "has_sponsor": false,
+      "is_reupload": false,
+      "title_words": 9,
+      "title_chars": 47,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": true,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": true,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "technology_ai",
+      "topic_name": "Technology & AI",
+      "one_person_story": false,
+      "topic_reason": "AI agents incident (news-driven)",
+      "recency_rank_all": 6,
+      "recency_rank_main": 5,
+      "newest15": true
+    },
+    {
+      "id": "QW_jlUn4gA8",
+      "title": "This Is What a Godlike Civilization Would Look Like",
+      "listing_title": "This Is What a Godlike Civilization Would Look Like",
+      "upload_date": "2026-09-22",
+      "weekday": "Tuesday",
+      "age_days": 72,
+      "duration_s": 852,
+      "views": 9898854,
+      "likes": 178300,
+      "comments": 7100,
+      "views_per_day": 137484,
+      "like_rate_pct": 1.8,
+      "comment_rate_per_1k": 0.72,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 9,
+      "title_chars": 51,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "space_physics",
+      "topic_name": "Space, cosmos & physics",
+      "one_person_story": false,
+      "topic_reason": "Barrow scale, godlike civilizations (cosmic-future genre)",
+      "recency_rank_all": 7,
+      "recency_rank_main": 6,
+      "newest15": true
+    },
+    {
+      "id": "0NY2gAftzJE",
+      "title": "This Woman Cured Her Cancer with an Insane Method",
+      "listing_title": "This Woman Cured Her Cancer with an Insane Method",
+      "upload_date": "2026-09-15",
+      "weekday": "Tuesday",
+      "age_days": 79,
+      "duration_s": 914,
+      "views": 21526817,
+      "likes": 233185,
+      "comments": 11000,
+      "views_per_day": 272491,
+      "like_rate_pct": 1.08,
+      "comment_rate_per_1k": 0.51,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 9,
+      "title_chars": 49,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": true,
+        "news_statement": true,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "body_health",
+      "topic_name": "Body & health",
+      "one_person_story": true,
+      "topic_reason": "virologist Beata Halassy treats her own cancer",
+      "recency_rank_all": 8,
+      "recency_rank_main": 7,
+      "newest15": true
+    },
+    {
+      "id": "Cyl3X88KEgg",
+      "title": "Why Humanity Will Never Leave The Solar System",
+      "listing_title": "Why Humanity Will Never Leave The Solar System",
+      "upload_date": "2026-08-04",
+      "weekday": "Tuesday",
+      "age_days": 121,
+      "duration_s": 764,
+      "views": 11797526,
+      "likes": 240234,
+      "comments": 17000,
+      "views_per_day": 97500,
+      "like_rate_pct": 2.04,
+      "comment_rate_per_1k": 1.44,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 8,
+      "title_chars": 46,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "space_physics",
+      "topic_name": "Space, cosmos & physics",
+      "one_person_story": false,
+      "topic_reason": "interstellar travel limits",
+      "recency_rank_all": 9,
+      "recency_rank_main": 8,
+      "newest15": true
+    },
+    {
+      "id": "PqtggjVAi8M",
+      "title": "How Are Memories Stored Inside Your Brain?",
+      "listing_title": "How Are Memories Stored Inside Your Brain?",
+      "upload_date": "2026-06-16",
+      "weekday": "Tuesday",
+      "age_days": 170,
+      "duration_s": 836,
+      "views": 3746150,
+      "likes": 122613,
+      "comments": 4500,
+      "views_per_day": 22036,
+      "like_rate_pct": 3.27,
+      "comment_rate_per_1k": 1.2,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 7,
+      "title_chars": 42,
+      "title_features": {
+        "you_your": true,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": true,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "mind_brain",
+      "topic_name": "Mind & brain",
+      "one_person_story": false,
+      "topic_reason": "how memories are stored",
+      "recency_rank_all": 10,
+      "recency_rank_main": 9,
+      "newest15": true
+    },
+    {
+      "id": "8qQW4LTWgtc",
+      "title": "Why Earth Sucks Compared to the Planet Hestia",
+      "listing_title": "Why Earth Sucks Compared to the Planet Hestia",
+      "upload_date": "2026-05-26",
+      "weekday": "Tuesday",
+      "age_days": 191,
+      "duration_s": 892,
+      "views": 8872767,
+      "likes": 214276,
+      "comments": 14000,
+      "views_per_day": 46454,
+      "like_rate_pct": 2.41,
+      "comment_rate_per_1k": 1.58,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 8,
+      "title_chars": 45,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "space_physics",
+      "topic_name": "Space, cosmos & physics",
+      "one_person_story": false,
+      "topic_reason": "exoplanet / super-Earth habitability",
+      "recency_rank_all": 11,
+      "recency_rank_main": 10,
+      "newest15": true
+    },
+    {
+      "id": "TYhNHX372ek",
+      "title": "The Uncomfortable Truth About Ozempic (Updated Version)",
+      "listing_title": "The Uncomfortable Truth About Ozempic (Updated Version)",
+      "upload_date": "2026-05-19",
+      "weekday": "Tuesday",
+      "age_days": 198,
+      "duration_s": 953,
+      "views": 7221973,
+      "likes": 159088,
+      "comments": 9000,
+      "views_per_day": 36475,
+      "like_rate_pct": 2.2,
+      "comment_rate_per_1k": 1.25,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": true,
+      "title_words": 7,
+      "title_chars": 55,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "body_health",
+      "topic_name": "Body & health",
+      "one_person_story": false,
+      "topic_reason": "Ozempic / GLP-1 (updated re-upload)",
+      "recency_rank_all": 12,
+      "recency_rank_main": 11,
+      "newest15": true
+    },
+    {
+      "id": "n-gYFcVx-8Y",
+      "title": "GERMANY IS OVER",
+      "listing_title": "GERMANY IS OVER",
+      "upload_date": "2026-05-05",
+      "weekday": "Tuesday",
+      "age_days": 212,
+      "duration_s": 844,
+      "views": 5310831,
+      "likes": 227518,
+      "comments": 33000,
+      "views_per_day": 25051,
+      "like_rate_pct": 4.28,
+      "comment_rate_per_1k": 6.21,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 3,
+      "title_chars": 15,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": true,
+        "x_is_adjective": true,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "society_countries",
+      "topic_name": "Society, countries & ethics",
+      "one_person_story": false,
+      "topic_reason": "Germany demographic / economic decline",
+      "recency_rank_all": 13,
+      "recency_rank_main": 12,
+      "newest15": true
+    },
+    {
+      "id": "dl0-TveDDGA",
+      "title": "Our Minds Are Weirder than You Think",
+      "listing_title": "Our Minds Are Weirder than You Think",
+      "upload_date": "2026-04-21",
+      "weekday": "Tuesday",
+      "age_days": 226,
+      "duration_s": 742,
+      "views": 3117929,
+      "likes": 116173,
+      "comments": 3800,
+      "views_per_day": 13796,
+      "like_rate_pct": 3.73,
+      "comment_rate_per_1k": 1.22,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 7,
+      "title_chars": 36,
+      "title_features": {
+        "you_your": true,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": true,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": true,
+        "superlative": false
+      },
+      "topic": "mind_brain",
+      "topic_name": "Mind & brain",
+      "one_person_story": false,
+      "topic_reason": "the human mind",
+      "recency_rank_all": 14,
+      "recency_rank_main": 13,
+      "newest15": true
+    },
+    {
+      "id": "h3DCdWyb0cc",
+      "title": "The Most Insane Megaproject You Never Heard About",
+      "listing_title": "The Most Insane Megaproject You Never Heard About",
+      "upload_date": "2026-03-30",
+      "weekday": "Monday",
+      "age_days": 248,
+      "duration_s": 786,
+      "views": 3833954,
+      "likes": 121143,
+      "comments": 5200,
+      "views_per_day": 15459,
+      "like_rate_pct": 3.16,
+      "comment_rate_per_1k": 1.36,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 8,
+      "title_chars": 49,
+      "title_features": {
+        "you_your": true,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": true,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": true
+      },
+      "topic": "history_civilization",
+      "topic_name": "History & civilization",
+      "one_person_story": false,
+      "topic_reason": "Project Plowshare, Cold War nuclear engineering",
+      "recency_rank_all": 15,
+      "recency_rank_main": 14,
+      "newest15": true
+    },
+    {
+      "id": "yDAAlojz8NU",
+      "title": "This Is the Scariest Place in The Universe",
+      "listing_title": "This Is the Scariest Place in The Universe",
+      "upload_date": "2026-03-10",
+      "weekday": "Tuesday",
+      "age_days": 268,
+      "duration_s": 553,
+      "views": 8834963,
+      "likes": 276801,
+      "comments": 10000,
+      "views_per_day": 32966,
+      "like_rate_pct": 3.13,
+      "comment_rate_per_1k": 1.13,
+      "kind": "main",
+      "has_sponsor": false,
+      "is_reupload": false,
+      "title_words": 8,
+      "title_chars": 42,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": true
+      },
+      "topic": "space_physics",
+      "topic_name": "Space, cosmos & physics",
+      "one_person_story": false,
+      "topic_reason": "cosmic voids",
+      "recency_rank_all": 16,
+      "recency_rank_main": 15,
+      "newest15": true
+    },
+    {
+      "id": "D0WQK7cMJn8",
+      "title": "We Made A New Channel!",
+      "listing_title": "We Made A New Channel!",
+      "upload_date": "2026-01-16",
+      "weekday": "Friday",
+      "age_days": 321,
+      "duration_s": 183,
+      "views": 2270971,
+      "likes": 88178,
+      "comments": 2500,
+      "views_per_day": 7075,
+      "like_rate_pct": 3.88,
+      "comment_rate_per_1k": 1.1,
+      "kind": "short_or_announcement",
+      "has_sponsor": false,
+      "is_reupload": false,
+      "title_words": 5,
+      "title_chars": 22,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": true,
+        "we_our_us": true,
+        "superlative": false
+      },
+      "recency_rank_all": 17
+    },
+    {
+      "id": "pHJIhxZEoxg",
+      "title": "Why Are There No Holes Around Trees?",
+      "listing_title": "Why Are There No Holes Around Trees?",
+      "upload_date": "2026-01-07",
+      "weekday": "Wednesday",
+      "age_days": 330,
+      "duration_s": 680,
+      "views": 5423205,
+      "likes": 177509,
+      "comments": 4900,
+      "views_per_day": 16434,
+      "like_rate_pct": 3.27,
+      "comment_rate_per_1k": 0.9,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 7,
+      "title_chars": 36,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": true,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "nature_animals",
+      "topic_name": "Nature & animals",
+      "one_person_story": false,
+      "topic_reason": "trees & roots (part 2)",
+      "recency_rank_all": 18,
+      "recency_rank_main": 16,
+      "newest15": false
+    },
+    {
+      "id": "UnrtLi7YIY4",
+      "title": "We Made A New Journal",
+      "listing_title": "We Made A New Journal",
+      "upload_date": "2025-12-30",
+      "weekday": "Tuesday",
+      "age_days": 338,
+      "duration_s": 77,
+      "views": 342952,
+      "likes": 9907,
+      "comments": 485,
+      "views_per_day": 1015,
+      "like_rate_pct": 2.89,
+      "comment_rate_per_1k": 1.41,
+      "kind": "short_or_announcement",
+      "has_sponsor": false,
+      "is_reupload": false,
+      "title_words": 5,
+      "title_chars": 21,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": true,
+        "we_our_us": true,
+        "superlative": false
+      },
+      "recency_rank_all": 19
+    },
+    {
+      "id": "H4KMQuyxH_Y",
+      "title": "Wait, Tattoo Lasering Is Insane!",
+      "listing_title": "Wait, Tattoo Lasering Is Insane!",
+      "upload_date": "2025-12-12",
+      "weekday": "Friday",
+      "age_days": 356,
+      "duration_s": 773,
+      "views": 4810837,
+      "likes": 119982,
+      "comments": 5900,
+      "views_per_day": 13514,
+      "like_rate_pct": 2.49,
+      "comment_rate_per_1k": 1.23,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 5,
+      "title_chars": 32,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": true,
+        "word_insane": true,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "body_health",
+      "topic_name": "Body & health",
+      "one_person_story": false,
+      "topic_reason": "tattoo laser removal & immune system",
+      "recency_rank_all": 20,
+      "recency_rank_main": 17,
+      "newest15": false
+    },
+    {
+      "id": "KNwMiydCYA4",
+      "title": "All Of Human History In One Hour",
+      "listing_title": "All Of Human History In One Hour",
+      "upload_date": "2025-12-05",
+      "weekday": "Friday",
+      "age_days": 363,
+      "duration_s": 3802,
+      "views": 4045205,
+      "likes": 120639,
+      "comments": 6100,
+      "views_per_day": 11144,
+      "like_rate_pct": 2.98,
+      "comment_rate_per_1k": 1.51,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 7,
+      "title_chars": 32,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": true,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "history_civilization",
+      "topic_name": "History & civilization",
+      "one_person_story": false,
+      "topic_reason": "1-hour human history movie",
+      "recency_rank_all": 21,
+      "recency_rank_main": 18,
+      "newest15": false
+    },
+    {
+      "id": "zozEm4f_dlw",
+      "title": "Astronomy Is In Crisis...And It's Incredibly Exciting",
+      "listing_title": "Astronomy Is In Crisis...And It's Incredibly Exciting",
+      "upload_date": "2025-12-02",
+      "weekday": "Tuesday",
+      "age_days": 366,
+      "duration_s": 681,
+      "views": 6550890,
+      "likes": 229695,
+      "comments": 13000,
+      "views_per_day": 17899,
+      "like_rate_pct": 3.51,
+      "comment_rate_per_1k": 1.98,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 7,
+      "title_chars": 53,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "space_physics",
+      "topic_name": "Space, cosmos & physics",
+      "one_person_story": false,
+      "topic_reason": "cosmology crisis, JWST data",
+      "recency_rank_all": 22,
+      "recency_rank_main": 19,
+      "newest15": false
+    },
+    {
+      "id": "ZSch_NgZpQs",
+      "title": "Trees Are So Weird",
+      "listing_title": "Trees Are So Weird",
+      "upload_date": "2025-11-25",
+      "weekday": "Tuesday",
+      "age_days": 373,
+      "duration_s": 687,
+      "views": 7094039,
+      "likes": 257340,
+      "comments": 7300,
+      "views_per_day": 19019,
+      "like_rate_pct": 3.63,
+      "comment_rate_per_1k": 1.03,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 4,
+      "title_chars": 18,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": true,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "nature_animals",
+      "topic_name": "Nature & animals",
+      "one_person_story": false,
+      "topic_reason": "trees",
+      "recency_rank_all": 23,
+      "recency_rank_main": 20,
+      "newest15": false
+    },
+    {
+      "id": "sOsqXKr4l30",
+      "title": "The Fat Problem",
+      "listing_title": "The Fat Problem",
+      "upload_date": "2025-11-18",
+      "weekday": "Tuesday",
+      "age_days": 380,
+      "duration_s": 696,
+      "views": 4953058,
+      "likes": 187112,
+      "comments": 6900,
+      "views_per_day": 13034,
+      "like_rate_pct": 3.78,
+      "comment_rate_per_1k": 1.39,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 3,
+      "title_chars": 15,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "body_health",
+      "topic_name": "Body & health",
+      "one_person_story": false,
+      "topic_reason": "fat as an organ / obesity",
+      "recency_rank_all": 24,
+      "recency_rank_main": 21,
+      "newest15": false
+    },
+    {
+      "id": "Mo1A45ShcMo",
+      "title": "You're More Stressed Than Ever - Let's Change That",
+      "listing_title": "You're More Stressed Than Ever - Let's Change That",
+      "upload_date": "2025-11-11",
+      "weekday": "Tuesday",
+      "age_days": 387,
+      "duration_s": 718,
+      "views": 7135342,
+      "likes": 274189,
+      "comments": 8400,
+      "views_per_day": 18438,
+      "like_rate_pct": 3.84,
+      "comment_rate_per_1k": 1.18,
+      "kind": "main",
+      "has_sponsor": false,
+      "is_reupload": false,
+      "title_words": 9,
+      "title_chars": 50,
+      "title_features": {
+        "you_your": true,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "body_health",
+      "topic_name": "Body & health",
+      "one_person_story": false,
+      "topic_reason": "stress biology",
+      "recency_rank_all": 25,
+      "recency_rank_main": 22,
+      "newest15": false
+    },
+    {
+      "id": "Brm71uCWr-I",
+      "title": "You Need To Quit Weed.",
+      "listing_title": "You Need To Quit Weed.",
+      "upload_date": "2025-11-04",
+      "weekday": "Tuesday",
+      "age_days": 394,
+      "duration_s": 762,
+      "views": 4732979,
+      "likes": 199966,
+      "comments": 30000,
+      "views_per_day": 12013,
+      "like_rate_pct": 4.22,
+      "comment_rate_per_1k": 6.34,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 5,
+      "title_chars": 22,
+      "title_features": {
+        "you_your": true,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "drugs",
+      "topic_name": "Drugs & substances",
+      "one_person_story": false,
+      "topic_reason": "cannabis (quitting)",
+      "recency_rank_all": 26,
+      "recency_rank_main": 23,
+      "newest15": false
+    },
+    {
+      "id": "_zfN9wnPvU0",
+      "title": "AI Slop Is Destroying The Internet",
+      "listing_title": "AI Slop Is Destroying The Internet",
+      "upload_date": "2025-10-07",
+      "weekday": "Tuesday",
+      "age_days": 422,
+      "duration_s": 592,
+      "views": 11537153,
+      "likes": 810949,
+      "comments": 39000,
+      "views_per_day": 27339,
+      "like_rate_pct": 7.03,
+      "comment_rate_per_1k": 3.38,
+      "kind": "main",
+      "has_sponsor": false,
+      "is_reupload": false,
+      "title_words": 6,
+      "title_chars": 34,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "technology_ai",
+      "topic_name": "Technology & AI",
+      "one_person_story": false,
+      "topic_reason": "AI-generated content on the internet",
+      "recency_rank_all": 27,
+      "recency_rank_main": 24,
+      "newest15": false
+    },
+    {
+      "id": "VMm-U2pHrXE",
+      "title": "We Found a Loophole to Survive the End of the Universe",
+      "listing_title": "We Found a Loophole to Survive the End of the Universe",
+      "upload_date": "2025-09-30",
+      "weekday": "Tuesday",
+      "age_days": 429,
+      "duration_s": 762,
+      "views": 4606876,
+      "likes": 154246,
+      "comments": 9000,
+      "views_per_day": 10739,
+      "like_rate_pct": 3.35,
+      "comment_rate_per_1k": 1.95,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 11,
+      "title_chars": 54,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": true,
+        "we_our_us": true,
+        "superlative": false
+      },
+      "topic": "space_physics",
+      "topic_name": "Space, cosmos & physics",
+      "one_person_story": false,
+      "topic_reason": "heat death of the universe",
+      "recency_rank_all": 28,
+      "recency_rank_main": 25,
+      "newest15": false
+    },
+    {
+      "id": "Zpq1GbPqhy4",
+      "title": "Pregnancy is Insane",
+      "listing_title": "Pregnancy is Insane",
+      "upload_date": "2025-09-23",
+      "weekday": "Tuesday",
+      "age_days": 436,
+      "duration_s": 795,
+      "views": 3766693,
+      "likes": 148854,
+      "comments": 11000,
+      "views_per_day": 8639,
+      "like_rate_pct": 3.95,
+      "comment_rate_per_1k": 2.92,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 3,
+      "title_chars": 19,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": true,
+        "word_insane": true,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "body_health",
+      "topic_name": "Body & health",
+      "one_person_story": false,
+      "topic_reason": "pregnancy biology",
+      "recency_rank_all": 29,
+      "recency_rank_main": 26,
+      "newest15": false
+    },
+    {
+      "id": "dKm7T13X7n4",
+      "title": "Can Humanity Stop A Planet-Killing Asteroid?",
+      "listing_title": "Can Humanity Stop A Planet-Killing Asteroid?",
+      "upload_date": "2025-09-16",
+      "weekday": "Tuesday",
+      "age_days": 443,
+      "duration_s": 763,
+      "views": 9786420,
+      "likes": 186535,
+      "comments": 8900,
+      "views_per_day": 22091,
+      "like_rate_pct": 1.91,
+      "comment_rate_per_1k": 0.91,
+      "kind": "main",
+      "has_sponsor": false,
+      "is_reupload": false,
+      "title_words": 6,
+      "title_chars": 44,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": true,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "space_physics",
+      "topic_name": "Space, cosmos & physics",
+      "one_person_story": false,
+      "topic_reason": "planetary defence vs asteroids",
+      "recency_rank_all": 30,
+      "recency_rank_main": 27,
+      "newest15": false
+    },
+    {
+      "id": "XunabxHzMuM",
+      "title": "This Game Took Us Two Years To Make",
+      "listing_title": "This Game Took Us Two Years To Make",
+      "upload_date": "2025-09-10",
+      "weekday": "Wednesday",
+      "age_days": 449,
+      "duration_s": 68,
+      "views": 717570,
+      "likes": 33827,
+      "comments": 1700,
+      "views_per_day": 1598,
+      "like_rate_pct": 4.71,
+      "comment_rate_per_1k": 2.37,
+      "kind": "short_or_announcement",
+      "has_sponsor": false,
+      "is_reupload": false,
+      "title_words": 8,
+      "title_chars": 35,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": true,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": true,
+        "we_our_us": true,
+        "superlative": false
+      },
+      "recency_rank_all": 31
+    },
+    {
+      "id": "gtDKKJq9u30",
+      "title": "The Dumbest Animal Alive",
+      "listing_title": "The Dumbest Animal Alive",
+      "upload_date": "2025-09-02",
+      "weekday": "Tuesday",
+      "age_days": 457,
+      "duration_s": 664,
+      "views": 5408673,
+      "likes": 198652,
+      "comments": 10000,
+      "views_per_day": 11835,
+      "like_rate_pct": 3.67,
+      "comment_rate_per_1k": 1.85,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 4,
+      "title_chars": 24,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": true
+      },
+      "topic": "nature_animals",
+      "topic_name": "Nature & animals",
+      "one_person_story": false,
+      "topic_reason": "ocean sunfish",
+      "recency_rank_all": 32,
+      "recency_rank_main": 28,
+      "newest15": false
+    },
+    {
+      "id": "u4LUix-BU0s",
+      "title": "The Drug To Master Reality",
+      "listing_title": "The Drug To Master Reality",
+      "upload_date": "2025-08-19",
+      "weekday": "Tuesday",
+      "age_days": 471,
+      "duration_s": 679,
+      "views": 5034366,
+      "likes": 191403,
+      "comments": 11000,
+      "views_per_day": 10689,
+      "like_rate_pct": 3.8,
+      "comment_rate_per_1k": 2.18,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 5,
+      "title_chars": 26,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "drugs",
+      "topic_name": "Drugs & substances",
+      "one_person_story": false,
+      "topic_reason": "amphetamines",
+      "recency_rank_all": 33,
+      "recency_rank_main": 29,
+      "newest15": false
+    },
+    {
+      "id": "aOwmt39L2IQ",
+      "title": "Alcohol is AMAZING",
+      "listing_title": "Alcohol is AMAZING",
+      "upload_date": "2025-08-12",
+      "weekday": "Tuesday",
+      "age_days": 478,
+      "duration_s": 852,
+      "views": 7196872,
+      "likes": 292912,
+      "comments": 19000,
+      "views_per_day": 15056,
+      "like_rate_pct": 4.07,
+      "comment_rate_per_1k": 2.64,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 3,
+      "title_chars": 18,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": true,
+        "x_is_adjective": true,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "drugs",
+      "topic_name": "Drugs & substances",
+      "one_person_story": false,
+      "topic_reason": "alcohol",
+      "recency_rank_all": 34,
+      "recency_rank_main": 30,
+      "newest15": false
+    },
+    {
+      "id": "7wK4peez9zE",
+      "title": "Let's Kill You a Billion Times to Make You Immortal",
+      "listing_title": "Let's Kill You a Billion Times to Make You Immortal",
+      "upload_date": "2025-07-29",
+      "weekday": "Tuesday",
+      "age_days": 492,
+      "duration_s": 709,
+      "views": 5101271,
+      "likes": 164248,
+      "comments": 10000,
+      "views_per_day": 10368,
+      "like_rate_pct": 3.22,
+      "comment_rate_per_1k": 1.96,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 10,
+      "title_chars": 51,
+      "title_features": {
+        "you_your": true,
+        "digit": false,
+        "number_incl_words": true,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "space_physics",
+      "topic_name": "Space, cosmos & physics",
+      "one_person_story": false,
+      "topic_reason": "quantum immortality / many-worlds (physics thought experiment)",
+      "recency_rank_all": 35,
+      "recency_rank_main": 31,
+      "newest15": false
+    },
+    {
+      "id": "efOW5NUTYB8",
+      "title": "When Your Body Attacks Itself – Autoimmune",
+      "listing_title": "When Your Body Attacks Itself – Autoimmune",
+      "upload_date": "2025-07-01",
+      "weekday": "Tuesday",
+      "age_days": 520,
+      "duration_s": 654,
+      "views": 3713150,
+      "likes": 117419,
+      "comments": 5600,
+      "views_per_day": 7141,
+      "like_rate_pct": 3.16,
+      "comment_rate_per_1k": 1.51,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 7,
+      "title_chars": 42,
+      "title_features": {
+        "you_your": true,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "body_health",
+      "topic_name": "Body & health",
+      "one_person_story": false,
+      "topic_reason": "autoimmune disease",
+      "recency_rank_all": 36,
+      "recency_rank_main": 32,
+      "newest15": false
+    },
+    {
+      "id": "zxq60I5RSW8",
+      "title": "How Nuclear Flies Protect You from Flesh-Eating Parasites",
+      "listing_title": "How Nuclear Flies Protect You from Flesh-Eating Parasites",
+      "upload_date": "2025-06-03",
+      "weekday": "Tuesday",
+      "age_days": 548,
+      "duration_s": 680,
+      "views": 6506137,
+      "likes": 170173,
+      "comments": 9000,
+      "views_per_day": 11873,
+      "like_rate_pct": 2.62,
+      "comment_rate_per_1k": 1.38,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 8,
+      "title_chars": 57,
+      "title_features": {
+        "you_your": true,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "nature_animals",
+      "topic_name": "Nature & animals",
+      "one_person_story": false,
+      "topic_reason": "screwworm & sterile-insect technique",
+      "recency_rank_all": 37,
+      "recency_rank_main": 33,
+      "newest15": false
+    },
+    {
+      "id": "m6KnVTYtSc0",
+      "title": "Why Does Fentanyl Feel So Good?",
+      "listing_title": "Why Does Fentanyl Feel So Good?",
+      "upload_date": "2025-05-20",
+      "weekday": "Tuesday",
+      "age_days": 562,
+      "duration_s": 897,
+      "views": 14732870,
+      "likes": 391721,
+      "comments": 24000,
+      "views_per_day": 26215,
+      "like_rate_pct": 2.66,
+      "comment_rate_per_1k": 1.63,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 6,
+      "title_chars": 31,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": true,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "drugs",
+      "topic_name": "Drugs & substances",
+      "one_person_story": false,
+      "topic_reason": "fentanyl / opioids",
+      "recency_rank_all": 38,
+      "recency_rank_main": 34,
+      "newest15": false
+    },
+    {
+      "id": "tRXy-b6_lBc",
+      "title": "What If It Rains Bananas For A Single Day? (Spoiler: It's Bad)",
+      "listing_title": "What If It Rains Bananas For A Single Day? (Spoiler: It's Bad)",
+      "upload_date": "2025-05-06",
+      "weekday": "Tuesday",
+      "age_days": 576,
+      "duration_s": 675,
+      "views": 5782415,
+      "likes": 163131,
+      "comments": 10000,
+      "views_per_day": 10039,
+      "like_rate_pct": 2.82,
+      "comment_rate_per_1k": 1.73,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 12,
+      "title_chars": 62,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": true,
+        "question_mark": true,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "other",
+      "topic_name": "Other / formats",
+      "one_person_story": false,
+      "topic_reason": "absurd viewer what-if questions",
+      "recency_rank_all": 39,
+      "recency_rank_main": 35,
+      "newest15": false
+    },
+    {
+      "id": "NYNBAxDfgrY",
+      "title": "Your Time Machine Broke - At The Worst Time In History",
+      "listing_title": "Your Time Machine Broke - At The Worst Time In History",
+      "upload_date": "2025-04-22",
+      "weekday": "Tuesday",
+      "age_days": 590,
+      "duration_s": 773,
+      "views": 6183319,
+      "likes": 200367,
+      "comments": 7800,
+      "views_per_day": 10480,
+      "like_rate_pct": 3.24,
+      "comment_rate_per_1k": 1.26,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 11,
+      "title_chars": 54,
+      "title_features": {
+        "you_your": true,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": true,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "history_civilization",
+      "topic_name": "History & civilization",
+      "one_person_story": false,
+      "topic_reason": "deep-time Earth history survival (time-travel framing)",
+      "recency_rank_all": 40,
+      "recency_rank_main": 36,
+      "newest15": false
+    },
+    {
+      "id": "Ufmu1WD2TSk",
+      "title": "SOUTH KOREA IS OVER",
+      "listing_title": "SOUTH KOREA IS OVER",
+      "upload_date": "2025-04-02",
+      "weekday": "Wednesday",
+      "age_days": 610,
+      "duration_s": 886,
+      "views": 16020134,
+      "likes": 502782,
+      "comments": 75000,
+      "views_per_day": 26263,
+      "like_rate_pct": 3.14,
+      "comment_rate_per_1k": 4.68,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 4,
+      "title_chars": 19,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": true,
+        "x_is_adjective": true,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "society_countries",
+      "topic_name": "Society, countries & ethics",
+      "one_person_story": false,
+      "topic_reason": "South Korea demographic collapse",
+      "recency_rank_all": 41,
+      "recency_rank_main": 37,
+      "newest15": false
+    },
+    {
+      "id": "wo_e0EvEZn8",
+      "title": "Why Your Brain Blinds You For 2 Hours Every Day",
+      "listing_title": "Why Your Brain Blinds You For 2 Hours Every Day",
+      "upload_date": "2025-03-18",
+      "weekday": "Tuesday",
+      "age_days": 625,
+      "duration_s": 753,
+      "views": 8959682,
+      "likes": 334073,
+      "comments": 16000,
+      "views_per_day": 14335,
+      "like_rate_pct": 3.73,
+      "comment_rate_per_1k": 1.79,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 10,
+      "title_chars": 47,
+      "title_features": {
+        "you_your": true,
+        "digit": true,
+        "number_incl_words": true,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "mind_brain",
+      "topic_name": "Mind & brain",
+      "one_person_story": false,
+      "topic_reason": "perception is prediction, saccadic blindness",
+      "recency_rank_all": 42,
+      "recency_rank_main": 38,
+      "newest15": false
+    },
+    {
+      "id": "5sVfTPaxRwk",
+      "title": "If You Eat Meat You Should Know This",
+      "listing_title": "If You Eat Meat You Should Know This",
+      "upload_date": "2025-02-25",
+      "weekday": "Tuesday",
+      "age_days": 646,
+      "duration_s": 929,
+      "views": 6398840,
+      "likes": 271535,
+      "comments": 25000,
+      "views_per_day": 9905,
+      "like_rate_pct": 4.24,
+      "comment_rate_per_1k": 3.91,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 8,
+      "title_chars": 36,
+      "title_features": {
+        "you_your": true,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "society_countries",
+      "topic_name": "Society, countries & ethics",
+      "one_person_story": false,
+      "topic_reason": "factory farming & meat ethics",
+      "recency_rank_all": 43,
+      "recency_rank_main": 39,
+      "newest15": false
+    },
+    {
+      "id": "dCiMUWw1BBc",
+      "title": "What Actual Aliens Might Look Like",
+      "listing_title": "What Actual Aliens Might Look Like",
+      "upload_date": "2025-02-04",
+      "weekday": "Tuesday",
+      "age_days": 667,
+      "duration_s": 952,
+      "views": 11783861,
+      "likes": 274457,
+      "comments": 9300,
+      "views_per_day": 17667,
+      "like_rate_pct": 2.33,
+      "comment_rate_per_1k": 0.79,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 6,
+      "title_chars": 34,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "space_physics",
+      "topic_name": "Space, cosmos & physics",
+      "one_person_story": false,
+      "topic_reason": "what aliens on other worlds might look like",
+      "recency_rank_all": 44,
+      "recency_rank_main": 40,
+      "newest15": false
+    },
+    {
+      "id": "9zCH37330f8",
+      "title": "The Real Reason Why You Have Allergies",
+      "listing_title": "The Real Reason Why You Have Allergies",
+      "upload_date": "2024-12-12",
+      "weekday": "Thursday",
+      "age_days": 721,
+      "duration_s": 750,
+      "views": 9174934,
+      "likes": 220138,
+      "comments": 7700,
+      "views_per_day": 12725,
+      "like_rate_pct": 2.4,
+      "comment_rate_per_1k": 0.84,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 7,
+      "title_chars": 38,
+      "title_features": {
+        "you_your": true,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "body_health",
+      "topic_name": "Body & health",
+      "one_person_story": false,
+      "topic_reason": "allergies & worms",
+      "recency_rank_all": 45,
+      "recency_rank_main": 41,
+      "newest15": false
+    },
+    {
+      "id": "reSfF60-2S4",
+      "title": "Is The World Getting More Violent?",
+      "listing_title": "Is The World Getting More Violent?",
+      "upload_date": "2024-12-10",
+      "weekday": "Tuesday",
+      "age_days": 723,
+      "duration_s": 777,
+      "views": 4693577,
+      "likes": 200383,
+      "comments": 26000,
+      "views_per_day": 6492,
+      "like_rate_pct": 4.27,
+      "comment_rate_per_1k": 5.54,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 6,
+      "title_chars": 34,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": true,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "society_countries",
+      "topic_name": "Society, countries & ethics",
+      "one_person_story": false,
+      "topic_reason": "global violence trend, revisit of 2014 video",
+      "recency_rank_all": 46,
+      "recency_rank_main": 42,
+      "newest15": false
+    },
+    {
+      "id": "BmUZ2wp1lM8",
+      "title": "Black Hole's Evil Twin - Gravastars Explained",
+      "listing_title": "Black Hole's Evil Twin - Gravastars Explained",
+      "upload_date": "2024-12-03",
+      "weekday": "Tuesday",
+      "age_days": 730,
+      "duration_s": 810,
+      "views": 10647090,
+      "likes": 261238,
+      "comments": 10000,
+      "views_per_day": 14585,
+      "like_rate_pct": 2.45,
+      "comment_rate_per_1k": 0.94,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 7,
+      "title_chars": 45,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "space_physics",
+      "topic_name": "Space, cosmos & physics",
+      "one_person_story": false,
+      "topic_reason": "gravastars, black-hole alternative",
+      "recency_rank_all": 47,
+      "recency_rank_main": 43,
+      "newest15": false
+    },
+    {
+      "id": "cHEOsKddURQ",
+      "title": "Vaping Is Too Good To Be True",
+      "listing_title": "Vaping Is Too Good To Be True",
+      "upload_date": "2024-11-19",
+      "weekday": "Tuesday",
+      "age_days": 744,
+      "duration_s": 833,
+      "views": 9490940,
+      "likes": 337664,
+      "comments": 16000,
+      "views_per_day": 12757,
+      "like_rate_pct": 3.56,
+      "comment_rate_per_1k": 1.69,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 7,
+      "title_chars": 29,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "drugs",
+      "topic_name": "Drugs & substances",
+      "one_person_story": false,
+      "topic_reason": "vaping / nicotine",
+      "recency_rank_all": 48,
+      "recency_rank_main": 44,
+      "newest15": false
+    },
+    {
+      "id": "qBRaI0ZeAf8",
+      "title": "We Have To Talk About Weed",
+      "listing_title": "We Have To Talk About Weed",
+      "upload_date": "2024-11-12",
+      "weekday": "Tuesday",
+      "age_days": 751,
+      "duration_s": 881,
+      "views": 13374902,
+      "likes": 505136,
+      "comments": 33000,
+      "views_per_day": 17809,
+      "like_rate_pct": 3.78,
+      "comment_rate_per_1k": 2.47,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 6,
+      "title_chars": 26,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": true,
+        "superlative": false
+      },
+      "topic": "drugs",
+      "topic_name": "Drugs & substances",
+      "one_person_story": false,
+      "topic_reason": "cannabis",
+      "recency_rank_all": 49,
+      "recency_rank_main": 45,
+      "newest15": false
+    },
+    {
+      "id": "E55uSCO5D2w",
+      "title": "The Most Insane Weapon You Never Heard About",
+      "listing_title": "The Most Insane Weapon You Never Heard About",
+      "upload_date": "2024-11-05",
+      "weekday": "Tuesday",
+      "age_days": 758,
+      "duration_s": 835,
+      "views": 14858771,
+      "likes": 343206,
+      "comments": 15000,
+      "views_per_day": 19603,
+      "like_rate_pct": 2.31,
+      "comment_rate_per_1k": 1.01,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 8,
+      "title_chars": 44,
+      "title_features": {
+        "you_your": true,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": true,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": true
+      },
+      "topic": "history_civilization",
+      "topic_name": "History & civilization",
+      "one_person_story": false,
+      "topic_reason": "Project Sundial, Cold War doomsday bomb",
+      "recency_rank_all": 50,
+      "recency_rank_main": 46,
+      "newest15": false
+    },
+    {
+      "id": "bgo7rm5Maqg",
+      "title": "We Fell For The Oldest Lie On The Internet",
+      "listing_title": "We Fell For The Oldest Lie On The Internet",
+      "upload_date": "2024-10-29",
+      "weekday": "Tuesday",
+      "age_days": 765,
+      "duration_s": 788,
+      "views": 9393489,
+      "likes": 436015,
+      "comments": 15000,
+      "views_per_day": 12279,
+      "like_rate_pct": 4.64,
+      "comment_rate_per_1k": 1.6,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 9,
+      "title_chars": 42,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": true,
+        "we_our_us": true,
+        "superlative": true
+      },
+      "topic": "other",
+      "topic_name": "Other / formats",
+      "one_person_story": false,
+      "topic_reason": "fact-check journey: '100,000 km of blood vessels' myth (meta/research story)",
+      "recency_rank_all": 51,
+      "recency_rank_main": 47,
+      "newest15": false
+    },
+    {
+      "id": "c1nYtX-NUsc",
+      "title": "Tired of Doomscrolling?",
+      "listing_title": "Tired of Doomscrolling?",
+      "upload_date": "2024-10-08",
+      "weekday": "Tuesday",
+      "age_days": 786,
+      "duration_s": 553,
+      "views": 6802530,
+      "likes": 302236,
+      "comments": 12000,
+      "views_per_day": 8655,
+      "like_rate_pct": 4.44,
+      "comment_rate_per_1k": 1.76,
+      "kind": "main",
+      "has_sponsor": false,
+      "is_reupload": false,
+      "title_words": 3,
+      "title_chars": 23,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": true,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "society_countries",
+      "topic_name": "Society, countries & ethics",
+      "one_person_story": false,
+      "topic_reason": "optimistic story for dark times (humanity's outlook)",
+      "recency_rank_all": 52,
+      "recency_rank_main": 48,
+      "newest15": false
+    },
+    {
+      "id": "VD6xJq8NguY",
+      "title": "There Is Life Hiding Inside Earth",
+      "listing_title": "There Is Life Hiding Inside Earth",
+      "upload_date": "2024-10-03",
+      "weekday": "Thursday",
+      "age_days": 791,
+      "duration_s": 687,
+      "views": 9012580,
+      "likes": 238323,
+      "comments": 8300,
+      "views_per_day": 11394,
+      "like_rate_pct": 2.64,
+      "comment_rate_per_1k": 0.92,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 6,
+      "title_chars": 33,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "nature_animals",
+      "topic_name": "Nature & animals",
+      "one_person_story": false,
+      "topic_reason": "deep biosphere microbes",
+      "recency_rank_all": 53,
+      "recency_rank_main": 49,
+      "newest15": false
+    },
+    {
+      "id": "oTx-GSF3cts",
+      "title": "This Video Might Save 58 Lives Next Week",
+      "listing_title": "This Video Might Save 58 Lives Next Week",
+      "upload_date": "2024-09-24",
+      "weekday": "Tuesday",
+      "age_days": 800,
+      "duration_s": 818,
+      "views": 5559579,
+      "likes": 398734,
+      "comments": 24000,
+      "views_per_day": 6949,
+      "like_rate_pct": 7.17,
+      "comment_rate_per_1k": 4.32,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 8,
+      "title_chars": 40,
+      "title_features": {
+        "you_your": false,
+        "digit": true,
+        "number_incl_words": true,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "body_health",
+      "topic_name": "Body & health",
+      "one_person_story": false,
+      "topic_reason": "everyday causes of death next week",
+      "recency_rank_all": 54,
+      "recency_rank_main": 50,
+      "newest15": false
+    },
+    {
+      "id": "SbvAaDN1bpE",
+      "title": "Why Scientists Are Puzzled By This Virus",
+      "listing_title": "Why Scientists Are Puzzled By This Virus",
+      "upload_date": "2024-09-17",
+      "weekday": "Tuesday",
+      "age_days": 807,
+      "duration_s": 644,
+      "views": 5738472,
+      "likes": 190475,
+      "comments": 4500,
+      "views_per_day": 7111,
+      "like_rate_pct": 3.32,
+      "comment_rate_per_1k": 0.78,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 7,
+      "title_chars": 40,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "body_health",
+      "topic_name": "Body & health",
+      "one_person_story": false,
+      "topic_reason": "human virome",
+      "recency_rank_all": 55,
+      "recency_rank_main": 51,
+      "newest15": false
+    },
+    {
+      "id": "vSSkDos2hzo",
+      "title": "We Need to Rethink Exercise (Updated Version)",
+      "listing_title": "We Need to Rethink Exercise (Updated Version)",
+      "upload_date": "2024-09-12",
+      "weekday": "Thursday",
+      "age_days": 812,
+      "duration_s": 787,
+      "views": 5981838,
+      "likes": 190895,
+      "comments": 6300,
+      "views_per_day": 7367,
+      "like_rate_pct": 3.19,
+      "comment_rate_per_1k": 1.05,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": true,
+      "title_words": 7,
+      "title_chars": 45,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": true,
+        "superlative": false
+      },
+      "topic": "body_health",
+      "topic_name": "Body & health",
+      "one_person_story": false,
+      "topic_reason": "exercise & calorie burn (re-upload)",
+      "recency_rank_all": 56,
+      "recency_rank_main": 52,
+      "newest15": false
+    },
+    {
+      "id": "dBxxi5XAm3U",
+      "title": "We Traveled Back in Time. Now Physicists Are Angry.",
+      "listing_title": "We Traveled Back in Time. Now Physicists Are Angry.",
+      "upload_date": "2024-08-27",
+      "weekday": "Tuesday",
+      "age_days": 828,
+      "duration_s": 680,
+      "views": 9780428,
+      "likes": 284521,
+      "comments": 9900,
+      "views_per_day": 11812,
+      "like_rate_pct": 2.91,
+      "comment_rate_per_1k": 1.01,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 9,
+      "title_chars": 51,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": true,
+        "we_our_us": true,
+        "superlative": false
+      },
+      "topic": "space_physics",
+      "topic_name": "Space, cosmos & physics",
+      "one_person_story": false,
+      "topic_reason": "relativity / twin paradox time travel",
+      "recency_rank_all": 57,
+      "recency_rank_main": 53,
+      "newest15": false
+    },
+    {
+      "id": "cRZOUcpiOxY",
+      "title": "Fever Feels Horrible, but is Actually Awesome!",
+      "listing_title": "Fever Feels Horrible, but is Actually Awesome!",
+      "upload_date": "2024-08-13",
+      "weekday": "Tuesday",
+      "age_days": 842,
+      "duration_s": 668,
+      "views": 11777643,
+      "likes": 361232,
+      "comments": 12000,
+      "views_per_day": 13988,
+      "like_rate_pct": 3.07,
+      "comment_rate_per_1k": 1.02,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 7,
+      "title_chars": 46,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "body_health",
+      "topic_name": "Body & health",
+      "one_person_story": false,
+      "topic_reason": "fever as immune defence",
+      "recency_rank_all": 58,
+      "recency_rank_main": 54,
+      "newest15": false
+    },
+    {
+      "id": "fa8k8IQ1_X0",
+      "title": "A.I. ‐ Humanity's Final Invention?",
+      "listing_title": "A.I. ‐ Humanity's Final Invention?",
+      "upload_date": "2024-08-06",
+      "weekday": "Tuesday",
+      "age_days": 849,
+      "duration_s": 1003,
+      "views": 12959997,
+      "likes": 320169,
+      "comments": 21000,
+      "views_per_day": 15265,
+      "like_rate_pct": 2.47,
+      "comment_rate_per_1k": 1.62,
+      "kind": "main",
+      "has_sponsor": true,
+      "is_reupload": false,
+      "title_words": 5,
+      "title_chars": 34,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": true,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "technology_ai",
+      "topic_name": "Technology & AI",
+      "one_person_story": false,
+      "topic_reason": "artificial superintelligence",
+      "recency_rank_all": 59,
+      "recency_rank_main": 55,
+      "newest15": false
+    },
+    {
+      "id": "GFLb5h2O2Ww",
+      "title": "This Disease is Deadlier Than The Plague",
+      "listing_title": "This Disease is Deadlier Than The Plague",
+      "upload_date": "2024-06-25",
+      "weekday": "Tuesday",
+      "age_days": 891,
+      "duration_s": 652,
+      "views": 11311699,
+      "likes": 463724,
+      "comments": 17000,
+      "views_per_day": 12696,
+      "like_rate_pct": 4.1,
+      "comment_rate_per_1k": 1.5,
+      "kind": "main",
+      "has_sponsor": false,
+      "is_reupload": false,
+      "title_words": 7,
+      "title_chars": 40,
+      "title_features": {
+        "you_your": false,
+        "digit": false,
+        "number_incl_words": false,
+        "question_mark": false,
+        "all_caps_word": false,
+        "x_is_adjective": false,
+        "word_insane": false,
+        "news_statement": false,
+        "we_our_us": false,
+        "superlative": false
+      },
+      "topic": "body_health",
+      "topic_name": "Body & health",
+      "one_person_story": false,
+      "topic_reason": "tuberculosis",
+      "recency_rank_all": 60,
+      "recency_rank_main": 56,
+      "newest15": false
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #080620; }
+    #space-canvas { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+  </style>
+  <div id="root" data-composition-id="space" data-width="1920" data-height="1080">
+    <canvas id="space-canvas" width="1920" height="1080" data-layout-allow-overflow></canvas>
+  </div>
+  <script>
+    (function () {
+      // local time = global - 6.6
+      const S = {
+        camE: { x: 80, y: 0, s: 0.92 }, aE: 1, phot: 0, timer: 0, timerA: 0, flash: 0, ring: 0, lineA: 1, moonPath: 0, moonLine: 0, moonLblA: 0,
+        camN: { x: 0, y: 0, s: 1.8 }, aN: 0, proxPath: 0, proxA: 0, proxLblA: 0, proxNameA: 0,
+        camG: { x: -60, y: 0, s: 1.6 }, aG: 0, andA: 0, andPath: 0, andLblA: 0, andNameA: 0,
+      };
+      const { redraw } = KW.bind(document.getElementById("space-canvas"), S, KW.drawSpace);
+      const tl = gsap.timeline({ paused: true, onUpdate: () => { S.t = tl.time(); KW.setDrift(S.t * 60); redraw(); } });
+      // the push carries across the cut, then a slow drift toward Earth while the light travels
+      tl.to(S.camE, { s: 0.97, duration: 1.6, ease: "power2.out" }, 0);
+      tl.to(S.camE, { x: -120, duration: 3.0, ease: "power2.inOut" }, 1.4);
+      // light packet Sun -> Earth at constant speed; the counter lands on 8:20 on "...twenty seconds"
+      tl.to(S, { phot: 1, timer: 1, duration: 3.3, ease: "none" }, 0.4);
+      tl.fromTo(S, { timerA: 0 }, { timerA: 1, duration: 0.35, ease: "power2.out" }, 2.2);
+      tl.to(S, { flash: 1, duration: 0.12, ease: "power2.out" }, 3.7);
+      tl.to(S, { flash: 0, duration: 0.6, ease: "power2.in" }, 3.85);
+      tl.fromTo(S, { ring: 0 }, { ring: 1, duration: 0.7, ease: "power2.out" }, 3.7);
+      tl.to(S, { timerA: 0, lineA: 0, duration: 0.3, ease: "power2.in" }, 4.3);
+      // zoom in to Earth and Moon (eased, ~26 %/s mean)
+      tl.to(S.camE, { s: 1.9, x: -655, y: -48, duration: 2.6, ease: "power2.inOut" }, 4.3);
+      tl.to(S.camE, { s: 1.84, duration: 1.7, ease: "sine.inOut" }, 6.9);
+      tl.to(S, { moonLine: 1, duration: 0.5, ease: "power1.out" }, 6.6);
+      tl.to(S, { moonPath: 1, duration: 1.3, ease: "none" }, 6.75);
+      tl.to(S, { moonLblA: 1, duration: 0.3, ease: "power2.out" }, 6.85);
+      tl.to(S, { moonLblA: 0, duration: 0.25, ease: "power2.in" }, 8.4);
+      // zoom-through out: Earth layer recedes, the neighbourhood comes in
+      tl.to(S.camE, { s: 0.95, x: -560, y: 0, duration: 2.0, ease: "power2.in" }, 8.6);
+      tl.to(S, { aE: 0, duration: 0.55, ease: "power2.in" }, 9.45);
+      tl.to(S, { aN: 1, duration: 0.6, ease: "power2.out" }, 9.75);
+      tl.to(S.camN, { s: 1.0, duration: 1.9, ease: "power2.out" }, 9.5);
+      tl.to(S, { proxA: 1, proxNameA: 1, duration: 0.5, ease: "power2.out" }, 9.9);
+      tl.to(S, { proxPath: 1, duration: 0.6, ease: "power1.out" }, 10.0);
+      tl.to(S, { proxLblA: 1, duration: 0.3, ease: "power2.out" }, 10.25);
+      tl.to(S.camN, { x: 200, duration: 2.6, ease: "power2.inOut" }, 10.0);
+      tl.to(S, { proxLblA: 0, proxNameA: 0, duration: 0.25, ease: "power2.in" }, 11.5);
+      // second zoom-through: neighbourhood -> galaxies
+      tl.to(S.camN, { s: 0.55, duration: 1.9, ease: "power2.in" }, 11.8);
+      tl.to(S, { aN: 0, duration: 0.5, ease: "power2.in" }, 12.5);
+      tl.to(S, { aG: 1, duration: 0.55, ease: "power2.out" }, 12.85);
+      tl.to(S.camG, { s: 1.0, duration: 1.9, ease: "power2.out" }, 12.6);
+      tl.to(S, { andA: 1, andNameA: 1, duration: 0.6, ease: "power2.out" }, 13.75);
+      tl.to(S, { andPath: 1, duration: 1.4, ease: "power1.inOut" }, 14.0);
+      tl.to(S.camG, { x: 220, duration: 4.0, ease: "power2.inOut" }, 14.0);
+      tl.to(S.camG, { s: 0.94, duration: 2.6, ease: "sine.inOut" }, 15.4);
+      tl.to(S, { andNameA: 0, duration: 0.3, ease: "power2.in" }, 15.0);
+      tl.to(S, { andLblA: 1, duration: 0.3, ease: "power2.out" }, 15.45);
+      tl.to(S, { andLblA: 0, duration: 0.3, ease: "power2.in" }, 17.1);
+      tl.set({}, {}, 18.0);
+      S.t = 0; KW.setDrift(0); redraw();
+      window.__timelines["space"] = tl;
+    })();
+  </script>
+</template>

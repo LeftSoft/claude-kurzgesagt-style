@@ -1,0 +1,28 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    #title-wrap { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    .title-line { font-family: "Poppins", sans-serif; font-weight: 700; color: #f2f5ff; font-size: 112px; line-height: 1.12; letter-spacing: 0.01em; text-align: center; }
+    .title-line .w { display: inline-block; margin: 0 0.16em; }
+    #title-accent { color: #8fe6ff; }
+  </style>
+  <div id="root" data-composition-id="title" data-width="1920" data-height="1080">
+    <div id="title-wrap">
+      <div class="title-line" id="title-l1"><span class="w">You</span><span class="w">are</span><span class="w">always</span></div>
+      <div class="title-line" id="title-l2"><span class="w">looking</span><span class="w">at</span><span class="w">the</span><span class="w" id="title-accent">past</span></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const words = document.querySelectorAll("#root .title-line .w");
+      // per word: blur + fade in on the spoken words (local 0 = 36.45 s)
+      const at = [0.0, 0.28, 0.48, 1.04, 1.36, 1.48, 1.60];
+      words.forEach((w, i) => {
+        tl.fromTo(w, { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power2.out" }, at[i]);
+      });
+      tl.set({}, {}, 3.55);
+      window.__timelines["title"] = tl;
+    })();
+  </script>
+</template>
